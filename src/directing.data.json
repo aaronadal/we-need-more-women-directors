@@ -1,0 +1,4133 @@
+[
+    {
+        "year_film": 1927,
+        "year_ceremony": 1928,
+        "ceremony": 1,
+        "category": "DIRECTING (Comedy Picture)",
+        "name": "Lewis Milestone",
+        "film": "Two Arabian Knights",
+        "winner": true
+    },
+    {
+        "year_film": 1927,
+        "year_ceremony": 1928,
+        "ceremony": 1,
+        "category": "DIRECTING (Comedy Picture)",
+        "name": "Ted Wilde",
+        "film": "Speedy",
+        "winner": false
+    },
+    {
+        "year_film": 1927,
+        "year_ceremony": 1928,
+        "ceremony": 1,
+        "category": "DIRECTING (Dramatic Picture)",
+        "name": "Frank Borzage",
+        "film": "7th Heaven",
+        "winner": true
+    },
+    {
+        "year_film": 1927,
+        "year_ceremony": 1928,
+        "ceremony": 1,
+        "category": "DIRECTING (Dramatic Picture)",
+        "name": "Herbert Brenon",
+        "film": "Sorrell and Son",
+        "winner": false
+    },
+    {
+        "year_film": 1927,
+        "year_ceremony": 1928,
+        "ceremony": 1,
+        "category": "DIRECTING (Dramatic Picture)",
+        "name": "King Vidor",
+        "film": "The Crowd",
+        "winner": false
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Lionel Barrymore",
+        "film": "Madame X",
+        "winner": false
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Harry Beaumont",
+        "film": "The Broadway Melody",
+        "winner": false
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Irving Cummings",
+        "film": "In Old Arizona",
+        "winner": false
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Frank Lloyd",
+        "film": "The Divine Lady",
+        "winner": true
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Frank Lloyd",
+        "film": "Drag;",
+        "winner": false
+    },
+    {
+        "year_film": 1928,
+        "year_ceremony": 1929,
+        "ceremony": 2,
+        "category": "DIRECTING",
+        "name": "Ernst Lubitsch",
+        "film": "The Patriot",
+        "winner": false
+    },
+    {
+        "year_film": 1929,
+        "year_ceremony": 1930,
+        "ceremony": 3,
+        "category": "DIRECTING",
+        "name": "Clarence Brown",
+        "film": "Anna Christie;",
+        "winner": false
+    },
+    {
+        "year_film": 1929,
+        "year_ceremony": 1930,
+        "ceremony": 3,
+        "category": "DIRECTING",
+        "name": "Robert Leonard",
+        "film": "The Divorcee",
+        "winner": false
+    },
+    {
+        "year_film": 1929,
+        "year_ceremony": 1930,
+        "ceremony": 3,
+        "category": "DIRECTING",
+        "name": "Ernst Lubitsch",
+        "film": "The Love Parade",
+        "winner": false
+    },
+    {
+        "year_film": 1929,
+        "year_ceremony": 1930,
+        "ceremony": 3,
+        "category": "DIRECTING",
+        "name": "Lewis Milestone",
+        "film": "All Quiet on the Western Front",
+        "winner": true
+    },
+    {
+        "year_film": 1929,
+        "year_ceremony": 1930,
+        "ceremony": 3,
+        "category": "DIRECTING",
+        "name": "King Vidor",
+        "film": "Hallelujah",
+        "winner": false
+    },
+    {
+        "year_film": 1930,
+        "year_ceremony": 1931,
+        "ceremony": 4,
+        "category": "DIRECTING",
+        "name": "Wesley Ruggles",
+        "film": "Cimarron",
+        "winner": false
+    },
+    {
+        "year_film": 1930,
+        "year_ceremony": 1931,
+        "ceremony": 4,
+        "category": "DIRECTING",
+        "name": "Clarence Brown",
+        "film": "A Free Soul",
+        "winner": false
+    },
+    {
+        "year_film": 1930,
+        "year_ceremony": 1931,
+        "ceremony": 4,
+        "category": "DIRECTING",
+        "name": "Lewis Milestone",
+        "film": "The Front Page",
+        "winner": false
+    },
+    {
+        "year_film": 1930,
+        "year_ceremony": 1931,
+        "ceremony": 4,
+        "category": "DIRECTING",
+        "name": "Josef Von Sternberg",
+        "film": "Morocco",
+        "winner": false
+    },
+    {
+        "year_film": 1930,
+        "year_ceremony": 1931,
+        "ceremony": 4,
+        "category": "DIRECTING",
+        "name": "Norman Taurog",
+        "film": "Skippy",
+        "winner": true
+    },
+    {
+        "year_film": 1931,
+        "year_ceremony": 1932,
+        "ceremony": 5,
+        "category": "DIRECTING",
+        "name": "Frank Borzage",
+        "film": "Bad Girl",
+        "winner": true
+    },
+    {
+        "year_film": 1931,
+        "year_ceremony": 1932,
+        "ceremony": 5,
+        "category": "DIRECTING",
+        "name": "King Vidor",
+        "film": "The Champ",
+        "winner": false
+    },
+    {
+        "year_film": 1931,
+        "year_ceremony": 1932,
+        "ceremony": 5,
+        "category": "DIRECTING",
+        "name": "Josef Von Sternberg",
+        "film": "Shanghai Express",
+        "winner": false
+    },
+    {
+        "year_film": 1932,
+        "year_ceremony": 1933,
+        "ceremony": 6,
+        "category": "DIRECTING",
+        "name": "Frank Lloyd",
+        "film": "Cavalcade",
+        "winner": true
+    },
+    {
+        "year_film": 1932,
+        "year_ceremony": 1933,
+        "ceremony": 6,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "Lady for a Day",
+        "winner": false
+    },
+    {
+        "year_film": 1932,
+        "year_ceremony": 1933,
+        "ceremony": 6,
+        "category": "DIRECTING",
+        "name": "George Cukor",
+        "film": "Little Women",
+        "winner": false
+    },
+    {
+        "year_film": 1934,
+        "year_ceremony": 1935,
+        "ceremony": 7,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "It Happened One Night",
+        "winner": true
+    },
+    {
+        "year_film": 1934,
+        "year_ceremony": 1935,
+        "ceremony": 7,
+        "category": "DIRECTING",
+        "name": "Victor Schertzinger",
+        "film": "One Night of Love",
+        "winner": false
+    },
+    {
+        "year_film": 1934,
+        "year_ceremony": 1935,
+        "ceremony": 7,
+        "category": "DIRECTING",
+        "name": "W. S. Van Dyke",
+        "film": "The Thin Man",
+        "winner": false
+    },
+    {
+        "year_film": 1935,
+        "year_ceremony": 1936,
+        "ceremony": 8,
+        "category": "DIRECTING",
+        "name": "Michael Curtiz",
+        "film": "Captain Blood",
+        "winner": false
+    },
+    {
+        "year_film": 1935,
+        "year_ceremony": 1936,
+        "ceremony": 8,
+        "category": "DIRECTING",
+        "name": "John Ford",
+        "film": "The Informer",
+        "winner": true
+    },
+    {
+        "year_film": 1935,
+        "year_ceremony": 1936,
+        "ceremony": 8,
+        "category": "DIRECTING",
+        "name": "Henry Hathaway",
+        "film": "The Lives of a Bengal Lancer",
+        "winner": false
+    },
+    {
+        "year_film": 1935,
+        "year_ceremony": 1936,
+        "ceremony": 8,
+        "category": "DIRECTING",
+        "name": "Frank Lloyd",
+        "film": "Mutiny on the Bounty",
+        "winner": false
+    },
+    {
+        "year_film": 1936,
+        "year_ceremony": 1937,
+        "ceremony": 9,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Dodsworth",
+        "winner": false
+    },
+    {
+        "year_film": 1936,
+        "year_ceremony": 1937,
+        "ceremony": 9,
+        "category": "DIRECTING",
+        "name": "Robert Z. Leonard",
+        "film": "The Great Ziegfeld",
+        "winner": false
+    },
+    {
+        "year_film": 1936,
+        "year_ceremony": 1937,
+        "ceremony": 9,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "Mr. Deeds Goes to Town",
+        "winner": true
+    },
+    {
+        "year_film": 1936,
+        "year_ceremony": 1937,
+        "ceremony": 9,
+        "category": "DIRECTING",
+        "name": "Gregory La Cava",
+        "film": "My Man Godfrey",
+        "winner": false
+    },
+    {
+        "year_film": 1936,
+        "year_ceremony": 1937,
+        "ceremony": 9,
+        "category": "DIRECTING",
+        "name": "W. S. Van Dyke",
+        "film": "San Francisco",
+        "winner": false
+    },
+    {
+        "year_film": 1937,
+        "year_ceremony": 1938,
+        "ceremony": 10,
+        "category": "DIRECTING",
+        "name": "Leo McCarey",
+        "film": "The Awful Truth",
+        "winner": true
+    },
+    {
+        "year_film": 1937,
+        "year_ceremony": 1938,
+        "ceremony": 10,
+        "category": "DIRECTING",
+        "name": "Sidney Franklin",
+        "film": "The Good Earth",
+        "winner": false
+    },
+    {
+        "year_film": 1937,
+        "year_ceremony": 1938,
+        "ceremony": 10,
+        "category": "DIRECTING",
+        "name": "William Dieterle",
+        "film": "The Life of Emile Zola",
+        "winner": false
+    },
+    {
+        "year_film": 1937,
+        "year_ceremony": 1938,
+        "ceremony": 10,
+        "category": "DIRECTING",
+        "name": "Gregory La Cava",
+        "film": "Stage Door",
+        "winner": false
+    },
+    {
+        "year_film": 1937,
+        "year_ceremony": 1938,
+        "ceremony": 10,
+        "category": "DIRECTING",
+        "name": "William Wellman",
+        "film": "A Star Is Born",
+        "winner": false
+    },
+    {
+        "year_film": 1938,
+        "year_ceremony": 1939,
+        "ceremony": 11,
+        "category": "DIRECTING",
+        "name": "Michael Curtiz",
+        "film": "Angels with Dirty Faces",
+        "winner": false
+    },
+    {
+        "year_film": 1938,
+        "year_ceremony": 1939,
+        "ceremony": 11,
+        "category": "DIRECTING",
+        "name": "Norman Taurog",
+        "film": "Boys Town",
+        "winner": false
+    },
+    {
+        "year_film": 1938,
+        "year_ceremony": 1939,
+        "ceremony": 11,
+        "category": "DIRECTING",
+        "name": "King Vidor",
+        "film": "The Citadel",
+        "winner": false
+    },
+    {
+        "year_film": 1938,
+        "year_ceremony": 1939,
+        "ceremony": 11,
+        "category": "DIRECTING",
+        "name": "Michael Curtiz",
+        "film": "Four Daughters",
+        "winner": false
+    },
+    {
+        "year_film": 1938,
+        "year_ceremony": 1939,
+        "ceremony": 11,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "You Can't Take It with You",
+        "winner": true
+    },
+    {
+        "year_film": 1939,
+        "year_ceremony": 1940,
+        "ceremony": 12,
+        "category": "DIRECTING",
+        "name": "Victor Fleming",
+        "film": "Gone with the Wind",
+        "winner": true
+    },
+    {
+        "year_film": 1939,
+        "year_ceremony": 1940,
+        "ceremony": 12,
+        "category": "DIRECTING",
+        "name": "Sam Wood",
+        "film": "Goodbye, Mr. Chips",
+        "winner": false
+    },
+    {
+        "year_film": 1939,
+        "year_ceremony": 1940,
+        "ceremony": 12,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "Mr. Smith Goes to Washington",
+        "winner": false
+    },
+    {
+        "year_film": 1939,
+        "year_ceremony": 1940,
+        "ceremony": 12,
+        "category": "DIRECTING",
+        "name": "John Ford",
+        "film": "Stagecoach",
+        "winner": false
+    },
+    {
+        "year_film": 1939,
+        "year_ceremony": 1940,
+        "ceremony": 12,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Wuthering Heights",
+        "winner": false
+    },
+    {
+        "year_film": 1940,
+        "year_ceremony": 1941,
+        "ceremony": 13,
+        "category": "DIRECTING",
+        "name": "John Ford",
+        "film": "The Grapes of Wrath",
+        "winner": true
+    },
+    {
+        "year_film": 1940,
+        "year_ceremony": 1941,
+        "ceremony": 13,
+        "category": "DIRECTING",
+        "name": "Sam Wood",
+        "film": "Kitty Foyle",
+        "winner": false
+    },
+    {
+        "year_film": 1940,
+        "year_ceremony": 1941,
+        "ceremony": 13,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "The Letter",
+        "winner": false
+    },
+    {
+        "year_film": 1940,
+        "year_ceremony": 1941,
+        "ceremony": 13,
+        "category": "DIRECTING",
+        "name": "George Cukor",
+        "film": "The Philadelphia Story",
+        "winner": false
+    },
+    {
+        "year_film": 1940,
+        "year_ceremony": 1941,
+        "ceremony": 13,
+        "category": "DIRECTING",
+        "name": "Alfred Hitchcock",
+        "film": "Rebecca",
+        "winner": false
+    },
+    {
+        "year_film": 1941,
+        "year_ceremony": 1942,
+        "ceremony": 14,
+        "category": "DIRECTING",
+        "name": "Orson Welles",
+        "film": "Citizen Kane",
+        "winner": false
+    },
+    {
+        "year_film": 1941,
+        "year_ceremony": 1942,
+        "ceremony": 14,
+        "category": "DIRECTING",
+        "name": "Alexander Hall",
+        "film": "Here Comes Mr. Jordan",
+        "winner": false
+    },
+    {
+        "year_film": 1941,
+        "year_ceremony": 1942,
+        "ceremony": 14,
+        "category": "DIRECTING",
+        "name": "John Ford",
+        "film": "How Green Was My Valley",
+        "winner": true
+    },
+    {
+        "year_film": 1941,
+        "year_ceremony": 1942,
+        "ceremony": 14,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "The Little Foxes",
+        "winner": false
+    },
+    {
+        "year_film": 1941,
+        "year_ceremony": 1942,
+        "ceremony": 14,
+        "category": "DIRECTING",
+        "name": "Howard Hawks",
+        "film": "Sergeant York",
+        "winner": false
+    },
+    {
+        "year_film": 1942,
+        "year_ceremony": 1943,
+        "ceremony": 15,
+        "category": "DIRECTING",
+        "name": "Sam Wood",
+        "film": "Kings Row",
+        "winner": false
+    },
+    {
+        "year_film": 1942,
+        "year_ceremony": 1943,
+        "ceremony": 15,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Mrs. Miniver",
+        "winner": true
+    },
+    {
+        "year_film": 1942,
+        "year_ceremony": 1943,
+        "ceremony": 15,
+        "category": "DIRECTING",
+        "name": "Mervyn LeRoy",
+        "film": "Random Harvest",
+        "winner": false
+    },
+    {
+        "year_film": 1942,
+        "year_ceremony": 1943,
+        "ceremony": 15,
+        "category": "DIRECTING",
+        "name": "John Farrow",
+        "film": "Wake Island",
+        "winner": false
+    },
+    {
+        "year_film": 1942,
+        "year_ceremony": 1943,
+        "ceremony": 15,
+        "category": "DIRECTING",
+        "name": "Michael Curtiz",
+        "film": "Yankee Doodle Dandy",
+        "winner": false
+    },
+    {
+        "year_film": 1943,
+        "year_ceremony": 1944,
+        "ceremony": 16,
+        "category": "DIRECTING",
+        "name": "Michael Curtiz",
+        "film": "Casablanca",
+        "winner": true
+    },
+    {
+        "year_film": 1943,
+        "year_ceremony": 1944,
+        "ceremony": 16,
+        "category": "DIRECTING",
+        "name": "Ernst Lubitsch",
+        "film": "Heaven Can Wait",
+        "winner": false
+    },
+    {
+        "year_film": 1943,
+        "year_ceremony": 1944,
+        "ceremony": 16,
+        "category": "DIRECTING",
+        "name": "Clarence Brown",
+        "film": "The Human Comedy",
+        "winner": false
+    },
+    {
+        "year_film": 1943,
+        "year_ceremony": 1944,
+        "ceremony": 16,
+        "category": "DIRECTING",
+        "name": "George Stevens",
+        "film": "The More the Merrier",
+        "winner": false
+    },
+    {
+        "year_film": 1943,
+        "year_ceremony": 1944,
+        "ceremony": 16,
+        "category": "DIRECTING",
+        "name": "Henry King",
+        "film": "The Song of Bernadette",
+        "winner": false
+    },
+    {
+        "year_film": 1944,
+        "year_ceremony": 1945,
+        "ceremony": 17,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Double Indemnity",
+        "winner": false
+    },
+    {
+        "year_film": 1944,
+        "year_ceremony": 1945,
+        "ceremony": 17,
+        "category": "DIRECTING",
+        "name": "Leo McCarey",
+        "film": "Going My Way",
+        "winner": true
+    },
+    {
+        "year_film": 1944,
+        "year_ceremony": 1945,
+        "ceremony": 17,
+        "category": "DIRECTING",
+        "name": "Otto Preminger",
+        "film": "Laura",
+        "winner": false
+    },
+    {
+        "year_film": 1944,
+        "year_ceremony": 1945,
+        "ceremony": 17,
+        "category": "DIRECTING",
+        "name": "Alfred Hitchcock",
+        "film": "Lifeboat",
+        "winner": false
+    },
+    {
+        "year_film": 1944,
+        "year_ceremony": 1945,
+        "ceremony": 17,
+        "category": "DIRECTING",
+        "name": "Henry King",
+        "film": "Wilson",
+        "winner": false
+    },
+    {
+        "year_film": 1945,
+        "year_ceremony": 1946,
+        "ceremony": 18,
+        "category": "DIRECTING",
+        "name": "Leo McCarey",
+        "film": "The Bells of St. Mary's",
+        "winner": false
+    },
+    {
+        "year_film": 1945,
+        "year_ceremony": 1946,
+        "ceremony": 18,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "The Lost Weekend",
+        "winner": true
+    },
+    {
+        "year_film": 1945,
+        "year_ceremony": 1946,
+        "ceremony": 18,
+        "category": "DIRECTING",
+        "name": "Clarence Brown",
+        "film": "National Velvet",
+        "winner": false
+    },
+    {
+        "year_film": 1945,
+        "year_ceremony": 1946,
+        "ceremony": 18,
+        "category": "DIRECTING",
+        "name": "Jean Renoir",
+        "film": "The Southerner",
+        "winner": false
+    },
+    {
+        "year_film": 1945,
+        "year_ceremony": 1946,
+        "ceremony": 18,
+        "category": "DIRECTING",
+        "name": "Alfred Hitchcock",
+        "film": "Spellbound",
+        "winner": false
+    },
+    {
+        "year_film": 1946,
+        "year_ceremony": 1947,
+        "ceremony": 19,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "The Best Years of Our Lives",
+        "winner": true
+    },
+    {
+        "year_film": 1946,
+        "year_ceremony": 1947,
+        "ceremony": 19,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "Brief Encounter",
+        "winner": false
+    },
+    {
+        "year_film": 1946,
+        "year_ceremony": 1947,
+        "ceremony": 19,
+        "category": "DIRECTING",
+        "name": "Frank Capra",
+        "film": "It's a Wonderful Life",
+        "winner": false
+    },
+    {
+        "year_film": 1946,
+        "year_ceremony": 1947,
+        "ceremony": 19,
+        "category": "DIRECTING",
+        "name": "Robert Siodmak",
+        "film": "The Killers",
+        "winner": false
+    },
+    {
+        "year_film": 1946,
+        "year_ceremony": 1947,
+        "ceremony": 19,
+        "category": "DIRECTING",
+        "name": "Clarence Brown",
+        "film": "The Yearling",
+        "winner": false
+    },
+    {
+        "year_film": 1947,
+        "year_ceremony": 1948,
+        "ceremony": 20,
+        "category": "DIRECTING",
+        "name": "Henry Koster",
+        "film": "The Bishop's Wife",
+        "winner": false
+    },
+    {
+        "year_film": 1947,
+        "year_ceremony": 1948,
+        "ceremony": 20,
+        "category": "DIRECTING",
+        "name": "Edward Dmytryk",
+        "film": "Crossfire",
+        "winner": false
+    },
+    {
+        "year_film": 1947,
+        "year_ceremony": 1948,
+        "ceremony": 20,
+        "category": "DIRECTING",
+        "name": "George Cukor",
+        "film": "A Double Life",
+        "winner": false
+    },
+    {
+        "year_film": 1947,
+        "year_ceremony": 1948,
+        "ceremony": 20,
+        "category": "DIRECTING",
+        "name": "Elia Kazan",
+        "film": "Gentleman's Agreement",
+        "winner": true
+    },
+    {
+        "year_film": 1947,
+        "year_ceremony": 1948,
+        "ceremony": 20,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "Great Expectations",
+        "winner": false
+    },
+    {
+        "year_film": 1948,
+        "year_ceremony": 1949,
+        "ceremony": 21,
+        "category": "DIRECTING",
+        "name": "Laurence Olivier",
+        "film": "Hamlet",
+        "winner": false
+    },
+    {
+        "year_film": 1948,
+        "year_ceremony": 1949,
+        "ceremony": 21,
+        "category": "DIRECTING",
+        "name": "Jean Negulesco",
+        "film": "Johnny Belinda",
+        "winner": false
+    },
+    {
+        "year_film": 1948,
+        "year_ceremony": 1949,
+        "ceremony": 21,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "The Search",
+        "winner": false
+    },
+    {
+        "year_film": 1948,
+        "year_ceremony": 1949,
+        "ceremony": 21,
+        "category": "DIRECTING",
+        "name": "Anatole Litvak",
+        "film": "The Snake Pit",
+        "winner": false
+    },
+    {
+        "year_film": 1948,
+        "year_ceremony": 1949,
+        "ceremony": 21,
+        "category": "DIRECTING",
+        "name": "John Huston",
+        "film": "The Treasure of the Sierra Madre",
+        "winner": true
+    },
+    {
+        "year_film": 1949,
+        "year_ceremony": 1950,
+        "ceremony": 22,
+        "category": "DIRECTING",
+        "name": "Robert Rossen",
+        "film": "All the King's Men",
+        "winner": false
+    },
+    {
+        "year_film": 1949,
+        "year_ceremony": 1950,
+        "ceremony": 22,
+        "category": "DIRECTING",
+        "name": "William A. Wellman",
+        "film": "Battleground",
+        "winner": false
+    },
+    {
+        "year_film": 1949,
+        "year_ceremony": 1950,
+        "ceremony": 22,
+        "category": "DIRECTING",
+        "name": "Carol Reed",
+        "film": "The Fallen Idol",
+        "winner": false
+    },
+    {
+        "year_film": 1949,
+        "year_ceremony": 1950,
+        "ceremony": 22,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "The Heiress",
+        "winner": false
+    },
+    {
+        "year_film": 1949,
+        "year_ceremony": 1950,
+        "ceremony": 22,
+        "category": "DIRECTING",
+        "name": "Joseph L. Mankiewicz",
+        "film": "A Letter to Three Wives",
+        "winner": true
+    },
+    {
+        "year_film": 1950,
+        "year_ceremony": 1951,
+        "ceremony": 23,
+        "category": "DIRECTING",
+        "name": "Joseph L. Mankiewicz",
+        "film": "All about Eve",
+        "winner": true
+    },
+    {
+        "year_film": 1950,
+        "year_ceremony": 1951,
+        "ceremony": 23,
+        "category": "DIRECTING",
+        "name": "John Huston",
+        "film": "The Asphalt Jungle",
+        "winner": false
+    },
+    {
+        "year_film": 1950,
+        "year_ceremony": 1951,
+        "ceremony": 23,
+        "category": "DIRECTING",
+        "name": "George Cukor",
+        "film": "Born Yesterday",
+        "winner": false
+    },
+    {
+        "year_film": 1950,
+        "year_ceremony": 1951,
+        "ceremony": 23,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Sunset Blvd.",
+        "winner": false
+    },
+    {
+        "year_film": 1950,
+        "year_ceremony": 1951,
+        "ceremony": 23,
+        "category": "DIRECTING",
+        "name": "Carol Reed",
+        "film": "The Third Man",
+        "winner": false
+    },
+    {
+        "year_film": 1951,
+        "year_ceremony": 1952,
+        "ceremony": 24,
+        "category": "DIRECTING",
+        "name": "John Huston",
+        "film": "The African Queen",
+        "winner": false
+    },
+    {
+        "year_film": 1951,
+        "year_ceremony": 1952,
+        "ceremony": 24,
+        "category": "DIRECTING",
+        "name": "Vincente Minnelli",
+        "film": "An American in Paris",
+        "winner": false
+    },
+    {
+        "year_film": 1951,
+        "year_ceremony": 1952,
+        "ceremony": 24,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Detective Story",
+        "winner": false
+    },
+    {
+        "year_film": 1951,
+        "year_ceremony": 1952,
+        "ceremony": 24,
+        "category": "DIRECTING",
+        "name": "George Stevens",
+        "film": "A Place in the Sun",
+        "winner": true
+    },
+    {
+        "year_film": 1951,
+        "year_ceremony": 1952,
+        "ceremony": 24,
+        "category": "DIRECTING",
+        "name": "Elia Kazan",
+        "film": "A Streetcar Named Desire",
+        "winner": false
+    },
+    {
+        "year_film": 1952,
+        "year_ceremony": 1953,
+        "ceremony": 25,
+        "category": "DIRECTING",
+        "name": "Joseph L. Mankiewicz",
+        "film": "Five Fingers",
+        "winner": false
+    },
+    {
+        "year_film": 1952,
+        "year_ceremony": 1953,
+        "ceremony": 25,
+        "category": "DIRECTING",
+        "name": "Cecil B. DeMille",
+        "film": "The Greatest Show on Earth",
+        "winner": false
+    },
+    {
+        "year_film": 1952,
+        "year_ceremony": 1953,
+        "ceremony": 25,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "High Noon",
+        "winner": false
+    },
+    {
+        "year_film": 1952,
+        "year_ceremony": 1953,
+        "ceremony": 25,
+        "category": "DIRECTING",
+        "name": "John Huston",
+        "film": "Moulin Rouge",
+        "winner": false
+    },
+    {
+        "year_film": 1952,
+        "year_ceremony": 1953,
+        "ceremony": 25,
+        "category": "DIRECTING",
+        "name": "John Ford",
+        "film": "The Quiet Man",
+        "winner": true
+    },
+    {
+        "year_film": 1953,
+        "year_ceremony": 1954,
+        "ceremony": 26,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "From Here to Eternity",
+        "winner": true
+    },
+    {
+        "year_film": 1953,
+        "year_ceremony": 1954,
+        "ceremony": 26,
+        "category": "DIRECTING",
+        "name": "Charles Walters",
+        "film": "Lili",
+        "winner": false
+    },
+    {
+        "year_film": 1953,
+        "year_ceremony": 1954,
+        "ceremony": 26,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Roman Holiday",
+        "winner": false
+    },
+    {
+        "year_film": 1953,
+        "year_ceremony": 1954,
+        "ceremony": 26,
+        "category": "DIRECTING",
+        "name": "George Stevens",
+        "film": "Shane",
+        "winner": false
+    },
+    {
+        "year_film": 1953,
+        "year_ceremony": 1954,
+        "ceremony": 26,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Stalag 17",
+        "winner": false
+    },
+    {
+        "year_film": 1954,
+        "year_ceremony": 1955,
+        "ceremony": 27,
+        "category": "DIRECTING",
+        "name": "George Seaton",
+        "film": "The Country Girl",
+        "winner": false
+    },
+    {
+        "year_film": 1954,
+        "year_ceremony": 1955,
+        "ceremony": 27,
+        "category": "DIRECTING",
+        "name": "William Wellman",
+        "film": "The High and the Mighty",
+        "winner": false
+    },
+    {
+        "year_film": 1954,
+        "year_ceremony": 1955,
+        "ceremony": 27,
+        "category": "DIRECTING",
+        "name": "Elia Kazan",
+        "film": "On the Waterfront",
+        "winner": true
+    },
+    {
+        "year_film": 1954,
+        "year_ceremony": 1955,
+        "ceremony": 27,
+        "category": "DIRECTING",
+        "name": "Alfred Hitchcock",
+        "film": "Rear Window",
+        "winner": false
+    },
+    {
+        "year_film": 1954,
+        "year_ceremony": 1955,
+        "ceremony": 27,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Sabrina",
+        "winner": false
+    },
+    {
+        "year_film": 1955,
+        "year_ceremony": 1956,
+        "ceremony": 28,
+        "category": "DIRECTING",
+        "name": "John Sturges",
+        "film": "Bad Day at Black Rock",
+        "winner": false
+    },
+    {
+        "year_film": 1955,
+        "year_ceremony": 1956,
+        "ceremony": 28,
+        "category": "DIRECTING",
+        "name": "Elia Kazan",
+        "film": "East of Eden",
+        "winner": false
+    },
+    {
+        "year_film": 1955,
+        "year_ceremony": 1956,
+        "ceremony": 28,
+        "category": "DIRECTING",
+        "name": "Delbert Mann",
+        "film": "Marty",
+        "winner": true
+    },
+    {
+        "year_film": 1955,
+        "year_ceremony": 1956,
+        "ceremony": 28,
+        "category": "DIRECTING",
+        "name": "Joshua Logan",
+        "film": "Picnic",
+        "winner": false
+    },
+    {
+        "year_film": 1955,
+        "year_ceremony": 1956,
+        "ceremony": 28,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "Summertime",
+        "winner": false
+    },
+    {
+        "year_film": 1956,
+        "year_ceremony": 1957,
+        "ceremony": 29,
+        "category": "DIRECTING",
+        "name": "Michael Anderson",
+        "film": "Around the World in 80 Days",
+        "winner": false
+    },
+    {
+        "year_film": 1956,
+        "year_ceremony": 1957,
+        "ceremony": 29,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Friendly Persuasion",
+        "winner": false
+    },
+    {
+        "year_film": 1956,
+        "year_ceremony": 1957,
+        "ceremony": 29,
+        "category": "DIRECTING",
+        "name": "George Stevens",
+        "film": "Giant",
+        "winner": true
+    },
+    {
+        "year_film": 1956,
+        "year_ceremony": 1957,
+        "ceremony": 29,
+        "category": "DIRECTING",
+        "name": "Walter Lang",
+        "film": "The King and I",
+        "winner": false
+    },
+    {
+        "year_film": 1956,
+        "year_ceremony": 1957,
+        "ceremony": 29,
+        "category": "DIRECTING",
+        "name": "King Vidor",
+        "film": "War and Peace",
+        "winner": false
+    },
+    {
+        "year_film": 1957,
+        "year_ceremony": 1958,
+        "ceremony": 30,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "The Bridge on the River Kwai",
+        "winner": true
+    },
+    {
+        "year_film": 1957,
+        "year_ceremony": 1958,
+        "ceremony": 30,
+        "category": "DIRECTING",
+        "name": "Mark Robson",
+        "film": "Peyton Place",
+        "winner": false
+    },
+    {
+        "year_film": 1957,
+        "year_ceremony": 1958,
+        "ceremony": 30,
+        "category": "DIRECTING",
+        "name": "Joshua Logan",
+        "film": "Sayonara",
+        "winner": false
+    },
+    {
+        "year_film": 1957,
+        "year_ceremony": 1958,
+        "ceremony": 30,
+        "category": "DIRECTING",
+        "name": "Sidney Lumet",
+        "film": "12 Angry Men",
+        "winner": false
+    },
+    {
+        "year_film": 1957,
+        "year_ceremony": 1958,
+        "ceremony": 30,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Witness for the Prosecution",
+        "winner": false
+    },
+    {
+        "year_film": 1958,
+        "year_ceremony": 1959,
+        "ceremony": 31,
+        "category": "DIRECTING",
+        "name": "Richard Brooks",
+        "film": "Cat on a Hot Tin Roof",
+        "winner": false
+    },
+    {
+        "year_film": 1958,
+        "year_ceremony": 1959,
+        "ceremony": 31,
+        "category": "DIRECTING",
+        "name": "Stanley Kramer",
+        "film": "The Defiant Ones",
+        "winner": false
+    },
+    {
+        "year_film": 1958,
+        "year_ceremony": 1959,
+        "ceremony": 31,
+        "category": "DIRECTING",
+        "name": "Vincente Minnelli",
+        "film": "Gigi",
+        "winner": true
+    },
+    {
+        "year_film": 1958,
+        "year_ceremony": 1959,
+        "ceremony": 31,
+        "category": "DIRECTING",
+        "name": "Robert Wise",
+        "film": "I Want to Live!",
+        "winner": false
+    },
+    {
+        "year_film": 1958,
+        "year_ceremony": 1959,
+        "ceremony": 31,
+        "category": "DIRECTING",
+        "name": "Mark Robson",
+        "film": "The Inn of the Sixth Happiness",
+        "winner": false
+    },
+    {
+        "year_film": 1959,
+        "year_ceremony": 1960,
+        "ceremony": 32,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "Ben-Hur",
+        "winner": true
+    },
+    {
+        "year_film": 1959,
+        "year_ceremony": 1960,
+        "ceremony": 32,
+        "category": "DIRECTING",
+        "name": "George Stevens",
+        "film": "The Diary of Anne Frank",
+        "winner": false
+    },
+    {
+        "year_film": 1959,
+        "year_ceremony": 1960,
+        "ceremony": 32,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "The Nun's Story",
+        "winner": false
+    },
+    {
+        "year_film": 1959,
+        "year_ceremony": 1960,
+        "ceremony": 32,
+        "category": "DIRECTING",
+        "name": "Jack Clayton",
+        "film": "Room at the Top",
+        "winner": false
+    },
+    {
+        "year_film": 1959,
+        "year_ceremony": 1960,
+        "ceremony": 32,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "Some Like It Hot",
+        "winner": false
+    },
+    {
+        "year_film": 1960,
+        "year_ceremony": 1961,
+        "ceremony": 33,
+        "category": "DIRECTING",
+        "name": "Billy Wilder",
+        "film": "The Apartment",
+        "winner": true
+    },
+    {
+        "year_film": 1960,
+        "year_ceremony": 1961,
+        "ceremony": 33,
+        "category": "DIRECTING",
+        "name": "Jules Dassin",
+        "film": "Never on Sunday",
+        "winner": false
+    },
+    {
+        "year_film": 1960,
+        "year_ceremony": 1961,
+        "ceremony": 33,
+        "category": "DIRECTING",
+        "name": "Alfred Hitchcock",
+        "film": "Psycho",
+        "winner": false
+    },
+    {
+        "year_film": 1960,
+        "year_ceremony": 1961,
+        "ceremony": 33,
+        "category": "DIRECTING",
+        "name": "Jack Cardiff",
+        "film": "Sons and Lovers",
+        "winner": false
+    },
+    {
+        "year_film": 1960,
+        "year_ceremony": 1961,
+        "ceremony": 33,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "The Sundowners",
+        "winner": false
+    },
+    {
+        "year_film": 1961,
+        "year_ceremony": 1962,
+        "ceremony": 34,
+        "category": "DIRECTING",
+        "name": "J. Lee Thompson",
+        "film": "The Guns of Navarone",
+        "winner": false
+    },
+    {
+        "year_film": 1961,
+        "year_ceremony": 1962,
+        "ceremony": 34,
+        "category": "DIRECTING",
+        "name": "Robert Rossen",
+        "film": "The Hustler",
+        "winner": false
+    },
+    {
+        "year_film": 1961,
+        "year_ceremony": 1962,
+        "ceremony": 34,
+        "category": "DIRECTING",
+        "name": "Stanley Kramer",
+        "film": "Judgment at Nuremberg",
+        "winner": false
+    },
+    {
+        "year_film": 1961,
+        "year_ceremony": 1962,
+        "ceremony": 34,
+        "category": "DIRECTING",
+        "name": "Federico Fellini",
+        "film": "La Dolce Vita",
+        "winner": false
+    },
+    {
+        "year_film": 1961,
+        "year_ceremony": 1962,
+        "ceremony": 34,
+        "category": "DIRECTING",
+        "name": "Robert Wise, Jerome Robbins",
+        "film": "West Side Story",
+        "winner": true
+    },
+    {
+        "year_film": 1962,
+        "year_ceremony": 1963,
+        "ceremony": 35,
+        "category": "DIRECTING",
+        "name": "Frank Perry",
+        "film": "David and Lisa",
+        "winner": false
+    },
+    {
+        "year_film": 1962,
+        "year_ceremony": 1963,
+        "ceremony": 35,
+        "category": "DIRECTING",
+        "name": "Pietro Germi",
+        "film": "Divorce--Italian Style",
+        "winner": false
+    },
+    {
+        "year_film": 1962,
+        "year_ceremony": 1963,
+        "ceremony": 35,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "Lawrence of Arabia",
+        "winner": true
+    },
+    {
+        "year_film": 1962,
+        "year_ceremony": 1963,
+        "ceremony": 35,
+        "category": "DIRECTING",
+        "name": "Arthur Penn",
+        "film": "The Miracle Worker",
+        "winner": false
+    },
+    {
+        "year_film": 1962,
+        "year_ceremony": 1963,
+        "ceremony": 35,
+        "category": "DIRECTING",
+        "name": "Robert Mulligan",
+        "film": "To Kill a Mockingbird",
+        "winner": false
+    },
+    {
+        "year_film": 1963,
+        "year_ceremony": 1964,
+        "ceremony": 36,
+        "category": "DIRECTING",
+        "name": "Elia Kazan",
+        "film": "America America",
+        "winner": false
+    },
+    {
+        "year_film": 1963,
+        "year_ceremony": 1964,
+        "ceremony": 36,
+        "category": "DIRECTING",
+        "name": "Otto Preminger",
+        "film": "The Cardinal",
+        "winner": false
+    },
+    {
+        "year_film": 1963,
+        "year_ceremony": 1964,
+        "ceremony": 36,
+        "category": "DIRECTING",
+        "name": "Federico Fellini",
+        "film": "Federico Fellini's 8-1\/2",
+        "winner": false
+    },
+    {
+        "year_film": 1963,
+        "year_ceremony": 1964,
+        "ceremony": 36,
+        "category": "DIRECTING",
+        "name": "Martin Ritt",
+        "film": "Hud",
+        "winner": false
+    },
+    {
+        "year_film": 1963,
+        "year_ceremony": 1964,
+        "ceremony": 36,
+        "category": "DIRECTING",
+        "name": "Tony Richardson",
+        "film": "Tom Jones",
+        "winner": true
+    },
+    {
+        "year_film": 1964,
+        "year_ceremony": 1965,
+        "ceremony": 37,
+        "category": "DIRECTING",
+        "name": "Peter Glenville",
+        "film": "Becket",
+        "winner": false
+    },
+    {
+        "year_film": 1964,
+        "year_ceremony": 1965,
+        "ceremony": 37,
+        "category": "DIRECTING",
+        "name": "Stanley Kubrick",
+        "film": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+        "winner": false
+    },
+    {
+        "year_film": 1964,
+        "year_ceremony": 1965,
+        "ceremony": 37,
+        "category": "DIRECTING",
+        "name": "Robert Stevenson",
+        "film": "Mary Poppins",
+        "winner": false
+    },
+    {
+        "year_film": 1964,
+        "year_ceremony": 1965,
+        "ceremony": 37,
+        "category": "DIRECTING",
+        "name": "George Cukor",
+        "film": "My Fair Lady",
+        "winner": true
+    },
+    {
+        "year_film": 1964,
+        "year_ceremony": 1965,
+        "ceremony": 37,
+        "category": "DIRECTING",
+        "name": "Michael Cacoyannis",
+        "film": "Zorba the Greek",
+        "winner": false
+    },
+    {
+        "year_film": 1965,
+        "year_ceremony": 1966,
+        "ceremony": 38,
+        "category": "DIRECTING",
+        "name": "William Wyler",
+        "film": "The Collector",
+        "winner": false
+    },
+    {
+        "year_film": 1965,
+        "year_ceremony": 1966,
+        "ceremony": 38,
+        "category": "DIRECTING",
+        "name": "John Schlesinger",
+        "film": "Darling",
+        "winner": false
+    },
+    {
+        "year_film": 1965,
+        "year_ceremony": 1966,
+        "ceremony": 38,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "Doctor Zhivago",
+        "winner": false
+    },
+    {
+        "year_film": 1965,
+        "year_ceremony": 1966,
+        "ceremony": 38,
+        "category": "DIRECTING",
+        "name": "Robert Wise",
+        "film": "The Sound of Music",
+        "winner": true
+    },
+    {
+        "year_film": 1965,
+        "year_ceremony": 1966,
+        "ceremony": 38,
+        "category": "DIRECTING",
+        "name": "Hiroshi Teshigahara",
+        "film": "Woman in the Dunes",
+        "winner": false
+    },
+    {
+        "year_film": 1966,
+        "year_ceremony": 1967,
+        "ceremony": 39,
+        "category": "DIRECTING",
+        "name": "Michelangelo Antonioni",
+        "film": "Blow-Up",
+        "winner": false
+    },
+    {
+        "year_film": 1966,
+        "year_ceremony": 1967,
+        "ceremony": 39,
+        "category": "DIRECTING",
+        "name": "Claude Lelouch",
+        "film": "A Man and a Woman",
+        "winner": false
+    },
+    {
+        "year_film": 1966,
+        "year_ceremony": 1967,
+        "ceremony": 39,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "A Man for All Seasons",
+        "winner": true
+    },
+    {
+        "year_film": 1966,
+        "year_ceremony": 1967,
+        "ceremony": 39,
+        "category": "DIRECTING",
+        "name": "Richard Brooks",
+        "film": "The Professionals",
+        "winner": false
+    },
+    {
+        "year_film": 1966,
+        "year_ceremony": 1967,
+        "ceremony": 39,
+        "category": "DIRECTING",
+        "name": "Mike Nichols",
+        "film": "Who's Afraid of Virginia Woolf?",
+        "winner": false
+    },
+    {
+        "year_film": 1967,
+        "year_ceremony": 1968,
+        "ceremony": 40,
+        "category": "DIRECTING",
+        "name": "Arthur Penn",
+        "film": "Bonnie and Clyde",
+        "winner": false
+    },
+    {
+        "year_film": 1967,
+        "year_ceremony": 1968,
+        "ceremony": 40,
+        "category": "DIRECTING",
+        "name": "Mike Nichols",
+        "film": "The Graduate",
+        "winner": true
+    },
+    {
+        "year_film": 1967,
+        "year_ceremony": 1968,
+        "ceremony": 40,
+        "category": "DIRECTING",
+        "name": "Stanley Kramer",
+        "film": "Guess Who's Coming to Dinner",
+        "winner": false
+    },
+    {
+        "year_film": 1967,
+        "year_ceremony": 1968,
+        "ceremony": 40,
+        "category": "DIRECTING",
+        "name": "Richard Brooks",
+        "film": "In Cold Blood",
+        "winner": false
+    },
+    {
+        "year_film": 1967,
+        "year_ceremony": 1968,
+        "ceremony": 40,
+        "category": "DIRECTING",
+        "name": "Norman Jewison",
+        "film": "In the Heat of the Night",
+        "winner": false
+    },
+    {
+        "year_film": 1968,
+        "year_ceremony": 1969,
+        "ceremony": 41,
+        "category": "DIRECTING",
+        "name": "Gillo Pontecorvo",
+        "film": "The Battle of Algiers",
+        "winner": false
+    },
+    {
+        "year_film": 1968,
+        "year_ceremony": 1969,
+        "ceremony": 41,
+        "category": "DIRECTING",
+        "name": "Anthony Harvey",
+        "film": "The Lion in Winter",
+        "winner": false
+    },
+    {
+        "year_film": 1968,
+        "year_ceremony": 1969,
+        "ceremony": 41,
+        "category": "DIRECTING",
+        "name": "Carol Reed",
+        "film": "Oliver!",
+        "winner": true
+    },
+    {
+        "year_film": 1968,
+        "year_ceremony": 1969,
+        "ceremony": 41,
+        "category": "DIRECTING",
+        "name": "Franco Zeffirelli",
+        "film": "Romeo and Juliet",
+        "winner": false
+    },
+    {
+        "year_film": 1968,
+        "year_ceremony": 1969,
+        "ceremony": 41,
+        "category": "DIRECTING",
+        "name": "Stanley Kubrick",
+        "film": "2001: A Space Odyssey",
+        "winner": false
+    },
+    {
+        "year_film": 1969,
+        "year_ceremony": 1970,
+        "ceremony": 42,
+        "category": "DIRECTING",
+        "name": "Arthur Penn",
+        "film": "Alice's Restaurant",
+        "winner": false
+    },
+    {
+        "year_film": 1969,
+        "year_ceremony": 1970,
+        "ceremony": 42,
+        "category": "DIRECTING",
+        "name": "George Roy Hill",
+        "film": "Butch Cassidy and the Sundance Kid",
+        "winner": false
+    },
+    {
+        "year_film": 1969,
+        "year_ceremony": 1970,
+        "ceremony": 42,
+        "category": "DIRECTING",
+        "name": "John Schlesinger",
+        "film": "Midnight Cowboy",
+        "winner": true
+    },
+    {
+        "year_film": 1969,
+        "year_ceremony": 1970,
+        "ceremony": 42,
+        "category": "DIRECTING",
+        "name": "Sydney Pollack",
+        "film": "They Shoot Horses, Don't They?",
+        "winner": false
+    },
+    {
+        "year_film": 1969,
+        "year_ceremony": 1970,
+        "ceremony": 42,
+        "category": "DIRECTING",
+        "name": "Costa-Gavras",
+        "film": "Z",
+        "winner": false
+    },
+    {
+        "year_film": 1970,
+        "year_ceremony": 1971,
+        "ceremony": 43,
+        "category": "DIRECTING",
+        "name": "Federico Fellini",
+        "film": "Fellini Satyricon",
+        "winner": false
+    },
+    {
+        "year_film": 1970,
+        "year_ceremony": 1971,
+        "ceremony": 43,
+        "category": "DIRECTING",
+        "name": "Arthur Hiller",
+        "film": "Love Story",
+        "winner": false
+    },
+    {
+        "year_film": 1970,
+        "year_ceremony": 1971,
+        "ceremony": 43,
+        "category": "DIRECTING",
+        "name": "Robert Altman",
+        "film": "M*A*S*H",
+        "winner": false
+    },
+    {
+        "year_film": 1970,
+        "year_ceremony": 1971,
+        "ceremony": 43,
+        "category": "DIRECTING",
+        "name": "Franklin J. Schaffner",
+        "film": "Patton",
+        "winner": true
+    },
+    {
+        "year_film": 1970,
+        "year_ceremony": 1971,
+        "ceremony": 43,
+        "category": "DIRECTING",
+        "name": "Ken Russell",
+        "film": "Women in Love",
+        "winner": false
+    },
+    {
+        "year_film": 1971,
+        "year_ceremony": 1972,
+        "ceremony": 44,
+        "category": "DIRECTING",
+        "name": "Stanley Kubrick",
+        "film": "A Clockwork Orange",
+        "winner": false
+    },
+    {
+        "year_film": 1971,
+        "year_ceremony": 1972,
+        "ceremony": 44,
+        "category": "DIRECTING",
+        "name": "Norman Jewison",
+        "film": "Fiddler on the Roof",
+        "winner": false
+    },
+    {
+        "year_film": 1971,
+        "year_ceremony": 1972,
+        "ceremony": 44,
+        "category": "DIRECTING",
+        "name": "William Friedkin",
+        "film": "The French Connection",
+        "winner": true
+    },
+    {
+        "year_film": 1971,
+        "year_ceremony": 1972,
+        "ceremony": 44,
+        "category": "DIRECTING",
+        "name": "Peter Bogdanovich",
+        "film": "The Last Picture Show",
+        "winner": false
+    },
+    {
+        "year_film": 1971,
+        "year_ceremony": 1972,
+        "ceremony": 44,
+        "category": "DIRECTING",
+        "name": "John Schlesinger",
+        "film": "Sunday Bloody Sunday",
+        "winner": false
+    },
+    {
+        "year_film": 1972,
+        "year_ceremony": 1973,
+        "ceremony": 45,
+        "category": "DIRECTING",
+        "name": "Bob Fosse",
+        "film": "Cabaret",
+        "winner": true
+    },
+    {
+        "year_film": 1972,
+        "year_ceremony": 1973,
+        "ceremony": 45,
+        "category": "DIRECTING",
+        "name": "John Boorman",
+        "film": "Deliverance",
+        "winner": false
+    },
+    {
+        "year_film": 1972,
+        "year_ceremony": 1973,
+        "ceremony": 45,
+        "category": "DIRECTING",
+        "name": "Jan Troell",
+        "film": "The Emigrants",
+        "winner": false
+    },
+    {
+        "year_film": 1972,
+        "year_ceremony": 1973,
+        "ceremony": 45,
+        "category": "DIRECTING",
+        "name": "Francis Ford Coppola",
+        "film": "The Godfather",
+        "winner": false
+    },
+    {
+        "year_film": 1972,
+        "year_ceremony": 1973,
+        "ceremony": 45,
+        "category": "DIRECTING",
+        "name": "Joseph L. Mankiewicz",
+        "film": "Sleuth",
+        "winner": false
+    },
+    {
+        "year_film": 1973,
+        "year_ceremony": 1974,
+        "ceremony": 46,
+        "category": "DIRECTING",
+        "name": "George Lucas",
+        "film": "American Graffiti",
+        "winner": false
+    },
+    {
+        "year_film": 1973,
+        "year_ceremony": 1974,
+        "ceremony": 46,
+        "category": "DIRECTING",
+        "name": "Ingmar Bergman",
+        "film": "Cries and Whispers",
+        "winner": false
+    },
+    {
+        "year_film": 1973,
+        "year_ceremony": 1974,
+        "ceremony": 46,
+        "category": "DIRECTING",
+        "name": "William Friedkin",
+        "film": "The Exorcist",
+        "winner": false
+    },
+    {
+        "year_film": 1973,
+        "year_ceremony": 1974,
+        "ceremony": 46,
+        "category": "DIRECTING",
+        "name": "Bernardo Bertolucci",
+        "film": "Last Tango in Paris",
+        "winner": false
+    },
+    {
+        "year_film": 1973,
+        "year_ceremony": 1974,
+        "ceremony": 46,
+        "category": "DIRECTING",
+        "name": "George Roy Hill",
+        "film": "The Sting",
+        "winner": true
+    },
+    {
+        "year_film": 1974,
+        "year_ceremony": 1975,
+        "ceremony": 47,
+        "category": "DIRECTING",
+        "name": "Roman Polanski",
+        "film": "Chinatown",
+        "winner": false
+    },
+    {
+        "year_film": 1974,
+        "year_ceremony": 1975,
+        "ceremony": 47,
+        "category": "DIRECTING",
+        "name": "Francois Truffaut",
+        "film": "Day for Night",
+        "winner": false
+    },
+    {
+        "year_film": 1974,
+        "year_ceremony": 1975,
+        "ceremony": 47,
+        "category": "DIRECTING",
+        "name": "Francis Ford Coppola",
+        "film": "The Godfather Part II",
+        "winner": true
+    },
+    {
+        "year_film": 1974,
+        "year_ceremony": 1975,
+        "ceremony": 47,
+        "category": "DIRECTING",
+        "name": "Bob Fosse",
+        "film": "Lenny",
+        "winner": false
+    },
+    {
+        "year_film": 1974,
+        "year_ceremony": 1975,
+        "ceremony": 47,
+        "category": "DIRECTING",
+        "name": "John Cassavetes",
+        "film": "A Woman under the Influence",
+        "winner": false
+    },
+    {
+        "year_film": 1975,
+        "year_ceremony": 1976,
+        "ceremony": 48,
+        "category": "DIRECTING",
+        "name": "Federico Fellini",
+        "film": "Amarcord",
+        "winner": false
+    },
+    {
+        "year_film": 1975,
+        "year_ceremony": 1976,
+        "ceremony": 48,
+        "category": "DIRECTING",
+        "name": "Stanley Kubrick",
+        "film": "Barry Lyndon",
+        "winner": false
+    },
+    {
+        "year_film": 1975,
+        "year_ceremony": 1976,
+        "ceremony": 48,
+        "category": "DIRECTING",
+        "name": "Sidney Lumet",
+        "film": "Dog Day Afternoon",
+        "winner": false
+    },
+    {
+        "year_film": 1975,
+        "year_ceremony": 1976,
+        "ceremony": 48,
+        "category": "DIRECTING",
+        "name": "Robert Altman",
+        "film": "Nashville",
+        "winner": false
+    },
+    {
+        "year_film": 1975,
+        "year_ceremony": 1976,
+        "ceremony": 48,
+        "category": "DIRECTING",
+        "name": "Milos Forman",
+        "film": "One Flew over the Cuckoo's Nest",
+        "winner": true
+    },
+    {
+        "year_film": 1976,
+        "year_ceremony": 1977,
+        "ceremony": 49,
+        "category": "DIRECTING",
+        "name": "Alan J. Pakula",
+        "film": "All the President's Men",
+        "winner": false
+    },
+    {
+        "year_film": 1976,
+        "year_ceremony": 1977,
+        "ceremony": 49,
+        "category": "DIRECTING",
+        "name": "Ingmar Bergman",
+        "film": "Face to Face",
+        "winner": false
+    },
+    {
+        "year_film": 1976,
+        "year_ceremony": 1977,
+        "ceremony": 49,
+        "category": "DIRECTING",
+        "name": "Sidney Lumet",
+        "film": "Network",
+        "winner": false
+    },
+    {
+        "year_film": 1976,
+        "year_ceremony": 1977,
+        "ceremony": 49,
+        "category": "DIRECTING",
+        "name": "John G. Avildsen",
+        "film": "Rocky",
+        "winner": true
+    },
+    {
+        "year_film": 1976,
+        "year_ceremony": 1977,
+        "ceremony": 49,
+        "category": "DIRECTING",
+        "name": "Lina Wertm\u00fcller",
+        "film": "Seven Beauties",
+        "winner": false
+    },
+    {
+        "year_film": 1977,
+        "year_ceremony": 1978,
+        "ceremony": 50,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Annie Hall",
+        "winner": true
+    },
+    {
+        "year_film": 1977,
+        "year_ceremony": 1978,
+        "ceremony": 50,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Close Encounters of the Third Kind",
+        "winner": false
+    },
+    {
+        "year_film": 1977,
+        "year_ceremony": 1978,
+        "ceremony": 50,
+        "category": "DIRECTING",
+        "name": "Fred Zinnemann",
+        "film": "Julia",
+        "winner": false
+    },
+    {
+        "year_film": 1977,
+        "year_ceremony": 1978,
+        "ceremony": 50,
+        "category": "DIRECTING",
+        "name": "George Lucas",
+        "film": "Star Wars",
+        "winner": false
+    },
+    {
+        "year_film": 1977,
+        "year_ceremony": 1978,
+        "ceremony": 50,
+        "category": "DIRECTING",
+        "name": "Herbert Ross",
+        "film": "The Turning Point",
+        "winner": false
+    },
+    {
+        "year_film": 1978,
+        "year_ceremony": 1979,
+        "ceremony": 51,
+        "category": "DIRECTING",
+        "name": "Hal Ashby",
+        "film": "Coming Home",
+        "winner": false
+    },
+    {
+        "year_film": 1978,
+        "year_ceremony": 1979,
+        "ceremony": 51,
+        "category": "DIRECTING",
+        "name": "Michael Cimino",
+        "film": "The Deer Hunter",
+        "winner": true
+    },
+    {
+        "year_film": 1978,
+        "year_ceremony": 1979,
+        "ceremony": 51,
+        "category": "DIRECTING",
+        "name": "Warren Beatty, Buck Henry",
+        "film": "Heaven Can Wait",
+        "winner": false
+    },
+    {
+        "year_film": 1978,
+        "year_ceremony": 1979,
+        "ceremony": 51,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Interiors",
+        "winner": false
+    },
+    {
+        "year_film": 1978,
+        "year_ceremony": 1979,
+        "ceremony": 51,
+        "category": "DIRECTING",
+        "name": "Alan Parker",
+        "film": "Midnight Express",
+        "winner": false
+    },
+    {
+        "year_film": 1979,
+        "year_ceremony": 1980,
+        "ceremony": 52,
+        "category": "DIRECTING",
+        "name": "Bob Fosse",
+        "film": "All That Jazz",
+        "winner": false
+    },
+    {
+        "year_film": 1979,
+        "year_ceremony": 1980,
+        "ceremony": 52,
+        "category": "DIRECTING",
+        "name": "Francis Coppola",
+        "film": "Apocalypse Now",
+        "winner": false
+    },
+    {
+        "year_film": 1979,
+        "year_ceremony": 1980,
+        "ceremony": 52,
+        "category": "DIRECTING",
+        "name": "Peter Yates",
+        "film": "Breaking Away",
+        "winner": false
+    },
+    {
+        "year_film": 1979,
+        "year_ceremony": 1980,
+        "ceremony": 52,
+        "category": "DIRECTING",
+        "name": "Robert Benton",
+        "film": "Kramer vs. Kramer",
+        "winner": true
+    },
+    {
+        "year_film": 1979,
+        "year_ceremony": 1980,
+        "ceremony": 52,
+        "category": "DIRECTING",
+        "name": "Edouard Molinaro",
+        "film": "La Cage aux Folles",
+        "winner": false
+    },
+    {
+        "year_film": 1980,
+        "year_ceremony": 1981,
+        "ceremony": 53,
+        "category": "DIRECTING",
+        "name": "David Lynch",
+        "film": "The Elephant Man",
+        "winner": false
+    },
+    {
+        "year_film": 1980,
+        "year_ceremony": 1981,
+        "ceremony": 53,
+        "category": "DIRECTING",
+        "name": "Robert Redford",
+        "film": "Ordinary People",
+        "winner": true
+    },
+    {
+        "year_film": 1980,
+        "year_ceremony": 1981,
+        "ceremony": 53,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "Raging Bull",
+        "winner": false
+    },
+    {
+        "year_film": 1980,
+        "year_ceremony": 1981,
+        "ceremony": 53,
+        "category": "DIRECTING",
+        "name": "Richard Rush",
+        "film": "The Stunt Man",
+        "winner": false
+    },
+    {
+        "year_film": 1980,
+        "year_ceremony": 1981,
+        "ceremony": 53,
+        "category": "DIRECTING",
+        "name": "Roman Polanski",
+        "film": "Tess",
+        "winner": false
+    },
+    {
+        "year_film": 1981,
+        "year_ceremony": 1982,
+        "ceremony": 54,
+        "category": "DIRECTING",
+        "name": "Louis Malle",
+        "film": "Atlantic City",
+        "winner": false
+    },
+    {
+        "year_film": 1981,
+        "year_ceremony": 1982,
+        "ceremony": 54,
+        "category": "DIRECTING",
+        "name": "Hugh Hudson",
+        "film": "Chariots of Fire",
+        "winner": false
+    },
+    {
+        "year_film": 1981,
+        "year_ceremony": 1982,
+        "ceremony": 54,
+        "category": "DIRECTING",
+        "name": "Mark Rydell",
+        "film": "On Golden Pond",
+        "winner": false
+    },
+    {
+        "year_film": 1981,
+        "year_ceremony": 1982,
+        "ceremony": 54,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Raiders of the Lost Ark",
+        "winner": false
+    },
+    {
+        "year_film": 1981,
+        "year_ceremony": 1982,
+        "ceremony": 54,
+        "category": "DIRECTING",
+        "name": "Warren Beatty",
+        "film": "Reds",
+        "winner": true
+    },
+    {
+        "year_film": 1982,
+        "year_ceremony": 1983,
+        "ceremony": 55,
+        "category": "DIRECTING",
+        "name": "Wolfgang Petersen",
+        "film": "Das Boot",
+        "winner": false
+    },
+    {
+        "year_film": 1982,
+        "year_ceremony": 1983,
+        "ceremony": 55,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "E.T. The Extra-Terrestrial",
+        "winner": false
+    },
+    {
+        "year_film": 1982,
+        "year_ceremony": 1983,
+        "ceremony": 55,
+        "category": "DIRECTING",
+        "name": "Richard Attenborough",
+        "film": "Gandhi",
+        "winner": true
+    },
+    {
+        "year_film": 1982,
+        "year_ceremony": 1983,
+        "ceremony": 55,
+        "category": "DIRECTING",
+        "name": "Sydney Pollack",
+        "film": "Tootsie",
+        "winner": false
+    },
+    {
+        "year_film": 1982,
+        "year_ceremony": 1983,
+        "ceremony": 55,
+        "category": "DIRECTING",
+        "name": "Sidney Lumet",
+        "film": "The Verdict",
+        "winner": false
+    },
+    {
+        "year_film": 1983,
+        "year_ceremony": 1984,
+        "ceremony": 56,
+        "category": "DIRECTING",
+        "name": "Peter Yates",
+        "film": "The Dresser",
+        "winner": false
+    },
+    {
+        "year_film": 1983,
+        "year_ceremony": 1984,
+        "ceremony": 56,
+        "category": "DIRECTING",
+        "name": "Ingmar Bergman",
+        "film": "Fanny & Alexander",
+        "winner": false
+    },
+    {
+        "year_film": 1983,
+        "year_ceremony": 1984,
+        "ceremony": 56,
+        "category": "DIRECTING",
+        "name": "Mike Nichols",
+        "film": "Silkwood",
+        "winner": false
+    },
+    {
+        "year_film": 1983,
+        "year_ceremony": 1984,
+        "ceremony": 56,
+        "category": "DIRECTING",
+        "name": "Bruce Beresford",
+        "film": "Tender Mercies",
+        "winner": false
+    },
+    {
+        "year_film": 1983,
+        "year_ceremony": 1984,
+        "ceremony": 56,
+        "category": "DIRECTING",
+        "name": "James L. Brooks",
+        "film": "Terms of Endearment",
+        "winner": true
+    },
+    {
+        "year_film": 1984,
+        "year_ceremony": 1985,
+        "ceremony": 57,
+        "category": "DIRECTING",
+        "name": "Milos Forman",
+        "film": "Amadeus",
+        "winner": true
+    },
+    {
+        "year_film": 1984,
+        "year_ceremony": 1985,
+        "ceremony": 57,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Broadway Danny Rose",
+        "winner": false
+    },
+    {
+        "year_film": 1984,
+        "year_ceremony": 1985,
+        "ceremony": 57,
+        "category": "DIRECTING",
+        "name": "Roland Joff\u00e9",
+        "film": "The Killing Fields",
+        "winner": false
+    },
+    {
+        "year_film": 1984,
+        "year_ceremony": 1985,
+        "ceremony": 57,
+        "category": "DIRECTING",
+        "name": "David Lean",
+        "film": "A Passage to India",
+        "winner": false
+    },
+    {
+        "year_film": 1984,
+        "year_ceremony": 1985,
+        "ceremony": 57,
+        "category": "DIRECTING",
+        "name": "Robert Benton",
+        "film": "Places in the Heart",
+        "winner": false
+    },
+    {
+        "year_film": 1985,
+        "year_ceremony": 1986,
+        "ceremony": 58,
+        "category": "DIRECTING",
+        "name": "Hector Babenco",
+        "film": "Kiss of the Spider Woman",
+        "winner": false
+    },
+    {
+        "year_film": 1985,
+        "year_ceremony": 1986,
+        "ceremony": 58,
+        "category": "DIRECTING",
+        "name": "Sydney Pollack",
+        "film": "Out of Africa",
+        "winner": true
+    },
+    {
+        "year_film": 1985,
+        "year_ceremony": 1986,
+        "ceremony": 58,
+        "category": "DIRECTING",
+        "name": "John Huston",
+        "film": "Prizzi's Honor",
+        "winner": false
+    },
+    {
+        "year_film": 1985,
+        "year_ceremony": 1986,
+        "ceremony": 58,
+        "category": "DIRECTING",
+        "name": "Akira Kurosawa",
+        "film": "Ran",
+        "winner": false
+    },
+    {
+        "year_film": 1985,
+        "year_ceremony": 1986,
+        "ceremony": 58,
+        "category": "DIRECTING",
+        "name": "Peter Weir",
+        "film": "Witness",
+        "winner": false
+    },
+    {
+        "year_film": 1986,
+        "year_ceremony": 1987,
+        "ceremony": 59,
+        "category": "DIRECTING",
+        "name": "David Lynch",
+        "film": "Blue Velvet",
+        "winner": false
+    },
+    {
+        "year_film": 1986,
+        "year_ceremony": 1987,
+        "ceremony": 59,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Hannah and Her Sisters",
+        "winner": false
+    },
+    {
+        "year_film": 1986,
+        "year_ceremony": 1987,
+        "ceremony": 59,
+        "category": "DIRECTING",
+        "name": "Roland Joff\u00e9",
+        "film": "The Mission",
+        "winner": false
+    },
+    {
+        "year_film": 1986,
+        "year_ceremony": 1987,
+        "ceremony": 59,
+        "category": "DIRECTING",
+        "name": "Oliver Stone",
+        "film": "Platoon",
+        "winner": true
+    },
+    {
+        "year_film": 1986,
+        "year_ceremony": 1987,
+        "ceremony": 59,
+        "category": "DIRECTING",
+        "name": "James Ivory",
+        "film": "A Room with a View",
+        "winner": false
+    },
+    {
+        "year_film": 1987,
+        "year_ceremony": 1988,
+        "ceremony": 60,
+        "category": "DIRECTING",
+        "name": "Adrian Lyne",
+        "film": "Fatal Attraction",
+        "winner": false
+    },
+    {
+        "year_film": 1987,
+        "year_ceremony": 1988,
+        "ceremony": 60,
+        "category": "DIRECTING",
+        "name": "John Boorman",
+        "film": "Hope and Glory",
+        "winner": false
+    },
+    {
+        "year_film": 1987,
+        "year_ceremony": 1988,
+        "ceremony": 60,
+        "category": "DIRECTING",
+        "name": "Bernardo Bertolucci",
+        "film": "The Last Emperor",
+        "winner": true
+    },
+    {
+        "year_film": 1987,
+        "year_ceremony": 1988,
+        "ceremony": 60,
+        "category": "DIRECTING",
+        "name": "Norman Jewison",
+        "film": "Moonstruck",
+        "winner": false
+    },
+    {
+        "year_film": 1987,
+        "year_ceremony": 1988,
+        "ceremony": 60,
+        "category": "DIRECTING",
+        "name": "Lasse Hallstr\u00f6m",
+        "film": "My Life as a Dog",
+        "winner": false
+    },
+    {
+        "year_film": 1988,
+        "year_ceremony": 1989,
+        "ceremony": 61,
+        "category": "DIRECTING",
+        "name": "Charles Crichton",
+        "film": "A Fish Called Wanda",
+        "winner": false
+    },
+    {
+        "year_film": 1988,
+        "year_ceremony": 1989,
+        "ceremony": 61,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "The Last Temptation of Christ",
+        "winner": false
+    },
+    {
+        "year_film": 1988,
+        "year_ceremony": 1989,
+        "ceremony": 61,
+        "category": "DIRECTING",
+        "name": "Alan Parker",
+        "film": "Mississippi Burning",
+        "winner": false
+    },
+    {
+        "year_film": 1988,
+        "year_ceremony": 1989,
+        "ceremony": 61,
+        "category": "DIRECTING",
+        "name": "Barry Levinson",
+        "film": "Rain Man",
+        "winner": true
+    },
+    {
+        "year_film": 1988,
+        "year_ceremony": 1989,
+        "ceremony": 61,
+        "category": "DIRECTING",
+        "name": "Mike Nichols",
+        "film": "Working Girl",
+        "winner": false
+    },
+    {
+        "year_film": 1989,
+        "year_ceremony": 1990,
+        "ceremony": 62,
+        "category": "DIRECTING",
+        "name": "Oliver Stone",
+        "film": "Born on the Fourth of July",
+        "winner": true
+    },
+    {
+        "year_film": 1989,
+        "year_ceremony": 1990,
+        "ceremony": 62,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Crimes and Misdemeanors",
+        "winner": false
+    },
+    {
+        "year_film": 1989,
+        "year_ceremony": 1990,
+        "ceremony": 62,
+        "category": "DIRECTING",
+        "name": "Peter Weir",
+        "film": "Dead Poets Society",
+        "winner": false
+    },
+    {
+        "year_film": 1989,
+        "year_ceremony": 1990,
+        "ceremony": 62,
+        "category": "DIRECTING",
+        "name": "Kenneth Branagh",
+        "film": "Henry V",
+        "winner": false
+    },
+    {
+        "year_film": 1989,
+        "year_ceremony": 1990,
+        "ceremony": 62,
+        "category": "DIRECTING",
+        "name": "Jim Sheridan",
+        "film": "My Left Foot",
+        "winner": false
+    },
+    {
+        "year_film": 1990,
+        "year_ceremony": 1991,
+        "ceremony": 63,
+        "category": "DIRECTING",
+        "name": "Kevin Costner",
+        "film": "Dances With Wolves",
+        "winner": true
+    },
+    {
+        "year_film": 1990,
+        "year_ceremony": 1991,
+        "ceremony": 63,
+        "category": "DIRECTING",
+        "name": "Francis Ford Coppola",
+        "film": "The Godfather, Part III",
+        "winner": false
+    },
+    {
+        "year_film": 1990,
+        "year_ceremony": 1991,
+        "ceremony": 63,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "Good Fellas",
+        "winner": false
+    },
+    {
+        "year_film": 1990,
+        "year_ceremony": 1991,
+        "ceremony": 63,
+        "category": "DIRECTING",
+        "name": "Stephen Frears",
+        "film": "The Grifters",
+        "winner": false
+    },
+    {
+        "year_film": 1990,
+        "year_ceremony": 1991,
+        "ceremony": 63,
+        "category": "DIRECTING",
+        "name": "Barbet Schroeder",
+        "film": "Reversal of Fortune",
+        "winner": false
+    },
+    {
+        "year_film": 1991,
+        "year_ceremony": 1992,
+        "ceremony": 64,
+        "category": "DIRECTING",
+        "name": "John Singleton",
+        "film": "Boyz N the Hood",
+        "winner": false
+    },
+    {
+        "year_film": 1991,
+        "year_ceremony": 1992,
+        "ceremony": 64,
+        "category": "DIRECTING",
+        "name": "Barry Levinson",
+        "film": "Bugsy",
+        "winner": false
+    },
+    {
+        "year_film": 1991,
+        "year_ceremony": 1992,
+        "ceremony": 64,
+        "category": "DIRECTING",
+        "name": "Oliver Stone",
+        "film": "JFK",
+        "winner": false
+    },
+    {
+        "year_film": 1991,
+        "year_ceremony": 1992,
+        "ceremony": 64,
+        "category": "DIRECTING",
+        "name": "Jonathan Demme",
+        "film": "The Silence of the Lambs",
+        "winner": true
+    },
+    {
+        "year_film": 1991,
+        "year_ceremony": 1992,
+        "ceremony": 64,
+        "category": "DIRECTING",
+        "name": "Ridley Scott",
+        "film": "Thelma & Louise",
+        "winner": false
+    },
+    {
+        "year_film": 1992,
+        "year_ceremony": 1993,
+        "ceremony": 65,
+        "category": "DIRECTING",
+        "name": "Neil Jordan",
+        "film": "The Crying Game",
+        "winner": false
+    },
+    {
+        "year_film": 1992,
+        "year_ceremony": 1993,
+        "ceremony": 65,
+        "category": "DIRECTING",
+        "name": "James Ivory",
+        "film": "Howards End",
+        "winner": false
+    },
+    {
+        "year_film": 1992,
+        "year_ceremony": 1993,
+        "ceremony": 65,
+        "category": "DIRECTING",
+        "name": "Robert Altman",
+        "film": "The Player",
+        "winner": false
+    },
+    {
+        "year_film": 1992,
+        "year_ceremony": 1993,
+        "ceremony": 65,
+        "category": "DIRECTING",
+        "name": "Martin Brest",
+        "film": "Scent of a Woman",
+        "winner": false
+    },
+    {
+        "year_film": 1992,
+        "year_ceremony": 1993,
+        "ceremony": 65,
+        "category": "DIRECTING",
+        "name": "Clint Eastwood",
+        "film": "Unforgiven",
+        "winner": true
+    },
+    {
+        "year_film": 1993,
+        "year_ceremony": 1994,
+        "ceremony": 66,
+        "category": "DIRECTING",
+        "name": "Jim Sheridan",
+        "film": "In the Name of the Father",
+        "winner": false
+    },
+    {
+        "year_film": 1993,
+        "year_ceremony": 1994,
+        "ceremony": 66,
+        "category": "DIRECTING",
+        "name": "Jane Campion",
+        "film": "The Piano",
+        "winner": false
+    },
+    {
+        "year_film": 1993,
+        "year_ceremony": 1994,
+        "ceremony": 66,
+        "category": "DIRECTING",
+        "name": "James Ivory",
+        "film": "The Remains of the Day",
+        "winner": false
+    },
+    {
+        "year_film": 1993,
+        "year_ceremony": 1994,
+        "ceremony": 66,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Schindler's List",
+        "winner": true
+    },
+    {
+        "year_film": 1993,
+        "year_ceremony": 1994,
+        "ceremony": 66,
+        "category": "DIRECTING",
+        "name": "Robert Altman",
+        "film": "Short Cuts",
+        "winner": false
+    },
+    {
+        "year_film": 1994,
+        "year_ceremony": 1995,
+        "ceremony": 67,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Bullets over Broadway",
+        "winner": false
+    },
+    {
+        "year_film": 1994,
+        "year_ceremony": 1995,
+        "ceremony": 67,
+        "category": "DIRECTING",
+        "name": "Robert Zemeckis",
+        "film": "Forrest Gump",
+        "winner": true
+    },
+    {
+        "year_film": 1994,
+        "year_ceremony": 1995,
+        "ceremony": 67,
+        "category": "DIRECTING",
+        "name": "Quentin Tarantino",
+        "film": "Pulp Fiction",
+        "winner": false
+    },
+    {
+        "year_film": 1994,
+        "year_ceremony": 1995,
+        "ceremony": 67,
+        "category": "DIRECTING",
+        "name": "Robert Redford",
+        "film": "Quiz Show",
+        "winner": false
+    },
+    {
+        "year_film": 1994,
+        "year_ceremony": 1995,
+        "ceremony": 67,
+        "category": "DIRECTING",
+        "name": "Krzysztof Kieslowski",
+        "film": "Red",
+        "winner": false
+    },
+    {
+        "year_film": 1995,
+        "year_ceremony": 1996,
+        "ceremony": 68,
+        "category": "DIRECTING",
+        "name": "Chris Noonan",
+        "film": "Babe",
+        "winner": false
+    },
+    {
+        "year_film": 1995,
+        "year_ceremony": 1996,
+        "ceremony": 68,
+        "category": "DIRECTING",
+        "name": "Mel Gibson",
+        "film": "Braveheart",
+        "winner": true
+    },
+    {
+        "year_film": 1995,
+        "year_ceremony": 1996,
+        "ceremony": 68,
+        "category": "DIRECTING",
+        "name": "Tim Robbins",
+        "film": "Dead Man Walking",
+        "winner": false
+    },
+    {
+        "year_film": 1995,
+        "year_ceremony": 1996,
+        "ceremony": 68,
+        "category": "DIRECTING",
+        "name": "Mike Figgis",
+        "film": "Leaving Las Vegas",
+        "winner": false
+    },
+    {
+        "year_film": 1995,
+        "year_ceremony": 1996,
+        "ceremony": 68,
+        "category": "DIRECTING",
+        "name": "Michael Radford",
+        "film": "The Postman (Il Postino)",
+        "winner": false
+    },
+    {
+        "year_film": 1996,
+        "year_ceremony": 1997,
+        "ceremony": 69,
+        "category": "DIRECTING",
+        "name": "Anthony Minghella",
+        "film": "The English Patient",
+        "winner": true
+    },
+    {
+        "year_film": 1996,
+        "year_ceremony": 1997,
+        "ceremony": 69,
+        "category": "DIRECTING",
+        "name": "Joel Coen",
+        "film": "Fargo",
+        "winner": false
+    },
+    {
+        "year_film": 1996,
+        "year_ceremony": 1997,
+        "ceremony": 69,
+        "category": "DIRECTING",
+        "name": "Milos Forman",
+        "film": "The People vs. Larry Flynt",
+        "winner": false
+    },
+    {
+        "year_film": 1996,
+        "year_ceremony": 1997,
+        "ceremony": 69,
+        "category": "DIRECTING",
+        "name": "Mike Leigh",
+        "film": "Secrets & Lies",
+        "winner": false
+    },
+    {
+        "year_film": 1996,
+        "year_ceremony": 1997,
+        "ceremony": 69,
+        "category": "DIRECTING",
+        "name": "Scott Hicks",
+        "film": "Shine",
+        "winner": false
+    },
+    {
+        "year_film": 1997,
+        "year_ceremony": 1998,
+        "ceremony": 70,
+        "category": "DIRECTING",
+        "name": "Peter Cattaneo",
+        "film": "The Full Monty",
+        "winner": false
+    },
+    {
+        "year_film": 1997,
+        "year_ceremony": 1998,
+        "ceremony": 70,
+        "category": "DIRECTING",
+        "name": "Gus Van Sant",
+        "film": "Good Will Hunting",
+        "winner": false
+    },
+    {
+        "year_film": 1997,
+        "year_ceremony": 1998,
+        "ceremony": 70,
+        "category": "DIRECTING",
+        "name": "Curtis Hanson",
+        "film": "L.A. Confidential",
+        "winner": false
+    },
+    {
+        "year_film": 1997,
+        "year_ceremony": 1998,
+        "ceremony": 70,
+        "category": "DIRECTING",
+        "name": "Atom Egoyan",
+        "film": "The Sweet Hereafter",
+        "winner": false
+    },
+    {
+        "year_film": 1997,
+        "year_ceremony": 1998,
+        "ceremony": 70,
+        "category": "DIRECTING",
+        "name": "James Cameron",
+        "film": "Titanic",
+        "winner": true
+    },
+    {
+        "year_film": 1998,
+        "year_ceremony": 1999,
+        "ceremony": 71,
+        "category": "DIRECTING",
+        "name": "Roberto Benigni",
+        "film": "Life Is Beautiful",
+        "winner": false
+    },
+    {
+        "year_film": 1998,
+        "year_ceremony": 1999,
+        "ceremony": 71,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Saving Private Ryan",
+        "winner": true
+    },
+    {
+        "year_film": 1998,
+        "year_ceremony": 1999,
+        "ceremony": 71,
+        "category": "DIRECTING",
+        "name": "John Madden",
+        "film": "Shakespeare in Love",
+        "winner": false
+    },
+    {
+        "year_film": 1998,
+        "year_ceremony": 1999,
+        "ceremony": 71,
+        "category": "DIRECTING",
+        "name": "Terrence Malick",
+        "film": "The Thin Red Line",
+        "winner": false
+    },
+    {
+        "year_film": 1998,
+        "year_ceremony": 1999,
+        "ceremony": 71,
+        "category": "DIRECTING",
+        "name": "Peter Weir",
+        "film": "The Truman Show",
+        "winner": false
+    },
+    {
+        "year_film": 1999,
+        "year_ceremony": 2000,
+        "ceremony": 72,
+        "category": "DIRECTING",
+        "name": "Sam Mendes",
+        "film": "American Beauty",
+        "winner": true
+    },
+    {
+        "year_film": 1999,
+        "year_ceremony": 2000,
+        "ceremony": 72,
+        "category": "DIRECTING",
+        "name": "Spike Jonze",
+        "film": "Being John Malkovich",
+        "winner": false
+    },
+    {
+        "year_film": 1999,
+        "year_ceremony": 2000,
+        "ceremony": 72,
+        "category": "DIRECTING",
+        "name": "Lasse Hallstr\u00f6m",
+        "film": "The Cider House Rules",
+        "winner": false
+    },
+    {
+        "year_film": 1999,
+        "year_ceremony": 2000,
+        "ceremony": 72,
+        "category": "DIRECTING",
+        "name": "Michael Mann",
+        "film": "The Insider",
+        "winner": false
+    },
+    {
+        "year_film": 1999,
+        "year_ceremony": 2000,
+        "ceremony": 72,
+        "category": "DIRECTING",
+        "name": "M. Night Shyamalan",
+        "film": "The Sixth Sense",
+        "winner": false
+    },
+    {
+        "year_film": 2000,
+        "year_ceremony": 2001,
+        "ceremony": 73,
+        "category": "DIRECTING",
+        "name": "Stephen Daldry",
+        "film": "Billy Elliot",
+        "winner": false
+    },
+    {
+        "year_film": 2000,
+        "year_ceremony": 2001,
+        "ceremony": 73,
+        "category": "DIRECTING",
+        "name": "Ang Lee",
+        "film": "Crouching Tiger, Hidden Dragon",
+        "winner": false
+    },
+    {
+        "year_film": 2000,
+        "year_ceremony": 2001,
+        "ceremony": 73,
+        "category": "DIRECTING",
+        "name": "Steven Soderbergh",
+        "film": "Erin Brockovich",
+        "winner": false
+    },
+    {
+        "year_film": 2000,
+        "year_ceremony": 2001,
+        "ceremony": 73,
+        "category": "DIRECTING",
+        "name": "Ridley Scott",
+        "film": "Gladiator",
+        "winner": false
+    },
+    {
+        "year_film": 2000,
+        "year_ceremony": 2001,
+        "ceremony": 73,
+        "category": "DIRECTING",
+        "name": "Steven Soderbergh",
+        "film": "Traffic",
+        "winner": true
+    },
+    {
+        "year_film": 2001,
+        "year_ceremony": 2002,
+        "ceremony": 74,
+        "category": "DIRECTING",
+        "name": "Ron Howard",
+        "film": "A Beautiful Mind",
+        "winner": true
+    },
+    {
+        "year_film": 2001,
+        "year_ceremony": 2002,
+        "ceremony": 74,
+        "category": "DIRECTING",
+        "name": "Ridley Scott",
+        "film": "Black Hawk Down",
+        "winner": false
+    },
+    {
+        "year_film": 2001,
+        "year_ceremony": 2002,
+        "ceremony": 74,
+        "category": "DIRECTING",
+        "name": "Robert Altman",
+        "film": "Gosford Park",
+        "winner": false
+    },
+    {
+        "year_film": 2001,
+        "year_ceremony": 2002,
+        "ceremony": 74,
+        "category": "DIRECTING",
+        "name": "Peter Jackson",
+        "film": "The Lord of the Rings: The Fellowship of the Ring",
+        "winner": false
+    },
+    {
+        "year_film": 2001,
+        "year_ceremony": 2002,
+        "ceremony": 74,
+        "category": "DIRECTING",
+        "name": "David Lynch",
+        "film": "Mulholland Drive",
+        "winner": false
+    },
+    {
+        "year_film": 2002,
+        "year_ceremony": 2003,
+        "ceremony": 75,
+        "category": "DIRECTING",
+        "name": "Rob Marshall",
+        "film": "Chicago",
+        "winner": false
+    },
+    {
+        "year_film": 2002,
+        "year_ceremony": 2003,
+        "ceremony": 75,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "Gangs of New York",
+        "winner": false
+    },
+    {
+        "year_film": 2002,
+        "year_ceremony": 2003,
+        "ceremony": 75,
+        "category": "DIRECTING",
+        "name": "Stephen Daldry",
+        "film": "The Hours",
+        "winner": false
+    },
+    {
+        "year_film": 2002,
+        "year_ceremony": 2003,
+        "ceremony": 75,
+        "category": "DIRECTING",
+        "name": "Roman Polanski",
+        "film": "The Pianist",
+        "winner": true
+    },
+    {
+        "year_film": 2002,
+        "year_ceremony": 2003,
+        "ceremony": 75,
+        "category": "DIRECTING",
+        "name": "Pedro Almod\u00f3var",
+        "film": "Talk to Her",
+        "winner": false
+    },
+    {
+        "year_film": 2003,
+        "year_ceremony": 2004,
+        "ceremony": 76,
+        "category": "DIRECTING",
+        "name": "Fernando Meirelles",
+        "film": "City of God",
+        "winner": false
+    },
+    {
+        "year_film": 2003,
+        "year_ceremony": 2004,
+        "ceremony": 76,
+        "category": "DIRECTING",
+        "name": "Peter Jackson",
+        "film": "The Lord of the Rings: The Return of the King",
+        "winner": true
+    },
+    {
+        "year_film": 2003,
+        "year_ceremony": 2004,
+        "ceremony": 76,
+        "category": "DIRECTING",
+        "name": "Sofia Coppola",
+        "film": "Lost in Translation",
+        "winner": false
+    },
+    {
+        "year_film": 2003,
+        "year_ceremony": 2004,
+        "ceremony": 76,
+        "category": "DIRECTING",
+        "name": "Peter Weir",
+        "film": "Master and Commander: The Far Side of the World",
+        "winner": false
+    },
+    {
+        "year_film": 2003,
+        "year_ceremony": 2004,
+        "ceremony": 76,
+        "category": "DIRECTING",
+        "name": "Clint Eastwood",
+        "film": "Mystic River",
+        "winner": false
+    },
+    {
+        "year_film": 2004,
+        "year_ceremony": 2005,
+        "ceremony": 77,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "The Aviator",
+        "winner": false
+    },
+    {
+        "year_film": 2004,
+        "year_ceremony": 2005,
+        "ceremony": 77,
+        "category": "DIRECTING",
+        "name": "Clint Eastwood",
+        "film": "Million Dollar Baby",
+        "winner": true
+    },
+    {
+        "year_film": 2004,
+        "year_ceremony": 2005,
+        "ceremony": 77,
+        "category": "DIRECTING",
+        "name": "Taylor Hackford",
+        "film": "Ray",
+        "winner": false
+    },
+    {
+        "year_film": 2004,
+        "year_ceremony": 2005,
+        "ceremony": 77,
+        "category": "DIRECTING",
+        "name": "Alexander Payne",
+        "film": "Sideways",
+        "winner": false
+    },
+    {
+        "year_film": 2004,
+        "year_ceremony": 2005,
+        "ceremony": 77,
+        "category": "DIRECTING",
+        "name": "Mike Leigh",
+        "film": "Vera Drake",
+        "winner": false
+    },
+    {
+        "year_film": 2005,
+        "year_ceremony": 2006,
+        "ceremony": 78,
+        "category": "DIRECTING",
+        "name": "Ang Lee",
+        "film": "Brokeback Mountain",
+        "winner": true
+    },
+    {
+        "year_film": 2005,
+        "year_ceremony": 2006,
+        "ceremony": 78,
+        "category": "DIRECTING",
+        "name": "Bennett Miller",
+        "film": "Capote",
+        "winner": false
+    },
+    {
+        "year_film": 2005,
+        "year_ceremony": 2006,
+        "ceremony": 78,
+        "category": "DIRECTING",
+        "name": "Paul Haggis",
+        "film": "Crash",
+        "winner": false
+    },
+    {
+        "year_film": 2005,
+        "year_ceremony": 2006,
+        "ceremony": 78,
+        "category": "DIRECTING",
+        "name": "George Clooney",
+        "film": "Good Night, and Good Luck.",
+        "winner": false
+    },
+    {
+        "year_film": 2005,
+        "year_ceremony": 2006,
+        "ceremony": 78,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Munich",
+        "winner": false
+    },
+    {
+        "year_film": 2006,
+        "year_ceremony": 2007,
+        "ceremony": 79,
+        "category": "DIRECTING",
+        "name": "Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu",
+        "film": "Babel",
+        "winner": false
+    },
+    {
+        "year_film": 2006,
+        "year_ceremony": 2007,
+        "ceremony": 79,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "The Departed",
+        "winner": true
+    },
+    {
+        "year_film": 2006,
+        "year_ceremony": 2007,
+        "ceremony": 79,
+        "category": "DIRECTING",
+        "name": "Clint Eastwood",
+        "film": "Letters from Iwo Jima",
+        "winner": false
+    },
+    {
+        "year_film": 2006,
+        "year_ceremony": 2007,
+        "ceremony": 79,
+        "category": "DIRECTING",
+        "name": "Stephen Frears",
+        "film": "The Queen",
+        "winner": false
+    },
+    {
+        "year_film": 2006,
+        "year_ceremony": 2007,
+        "ceremony": 79,
+        "category": "DIRECTING",
+        "name": "Paul Greengrass",
+        "film": "United 93",
+        "winner": false
+    },
+    {
+        "year_film": 2007,
+        "year_ceremony": 2008,
+        "ceremony": 80,
+        "category": "DIRECTING",
+        "name": "Julian Schnabel",
+        "film": "The Diving Bell and the Butterfly",
+        "winner": false
+    },
+    {
+        "year_film": 2007,
+        "year_ceremony": 2008,
+        "ceremony": 80,
+        "category": "DIRECTING",
+        "name": "Jason Reitman",
+        "film": "Juno",
+        "winner": false
+    },
+    {
+        "year_film": 2007,
+        "year_ceremony": 2008,
+        "ceremony": 80,
+        "category": "DIRECTING",
+        "name": "Tony Gilroy",
+        "film": "Michael Clayton",
+        "winner": false
+    },
+    {
+        "year_film": 2007,
+        "year_ceremony": 2008,
+        "ceremony": 80,
+        "category": "DIRECTING",
+        "name": "Joel Coen and Ethan Coen",
+        "film": "No Country for Old Men",
+        "winner": true
+    },
+    {
+        "year_film": 2007,
+        "year_ceremony": 2008,
+        "ceremony": 80,
+        "category": "DIRECTING",
+        "name": "Paul Thomas Anderson",
+        "film": "There Will Be Blood",
+        "winner": false
+    },
+    {
+        "year_film": 2008,
+        "year_ceremony": 2009,
+        "ceremony": 81,
+        "category": "DIRECTING",
+        "name": "David Fincher",
+        "film": "The Curious Case of Benjamin Button",
+        "winner": false
+    },
+    {
+        "year_film": 2008,
+        "year_ceremony": 2009,
+        "ceremony": 81,
+        "category": "DIRECTING",
+        "name": "Ron Howard",
+        "film": "Frost\/Nixon",
+        "winner": false
+    },
+    {
+        "year_film": 2008,
+        "year_ceremony": 2009,
+        "ceremony": 81,
+        "category": "DIRECTING",
+        "name": "Gus Van Sant",
+        "film": "Milk",
+        "winner": false
+    },
+    {
+        "year_film": 2008,
+        "year_ceremony": 2009,
+        "ceremony": 81,
+        "category": "DIRECTING",
+        "name": "Stephen Daldry",
+        "film": "The Reader",
+        "winner": false
+    },
+    {
+        "year_film": 2008,
+        "year_ceremony": 2009,
+        "ceremony": 81,
+        "category": "DIRECTING",
+        "name": "Danny Boyle",
+        "film": "Slumdog Millionaire",
+        "winner": true
+    },
+    {
+        "year_film": 2009,
+        "year_ceremony": 2010,
+        "ceremony": 82,
+        "category": "DIRECTING",
+        "name": "James Cameron",
+        "film": "Avatar",
+        "winner": false
+    },
+    {
+        "year_film": 2009,
+        "year_ceremony": 2010,
+        "ceremony": 82,
+        "category": "DIRECTING",
+        "name": "Kathryn Bigelow",
+        "film": "The Hurt Locker",
+        "winner": true
+    },
+    {
+        "year_film": 2009,
+        "year_ceremony": 2010,
+        "ceremony": 82,
+        "category": "DIRECTING",
+        "name": "Quentin Tarantino",
+        "film": "Inglourious Basterds",
+        "winner": false
+    },
+    {
+        "year_film": 2009,
+        "year_ceremony": 2010,
+        "ceremony": 82,
+        "category": "DIRECTING",
+        "name": "Lee Daniels",
+        "film": "Precious: Based on the Novel 'Push' by Sapphire",
+        "winner": false
+    },
+    {
+        "year_film": 2009,
+        "year_ceremony": 2010,
+        "ceremony": 82,
+        "category": "DIRECTING",
+        "name": "Jason Reitman",
+        "film": "Up in the Air",
+        "winner": false
+    },
+    {
+        "year_film": 2010,
+        "year_ceremony": 2011,
+        "ceremony": 83,
+        "category": "DIRECTING",
+        "name": "Darren Aronofsky",
+        "film": "Black Swan",
+        "winner": false
+    },
+    {
+        "year_film": 2010,
+        "year_ceremony": 2011,
+        "ceremony": 83,
+        "category": "DIRECTING",
+        "name": "David O. Russell",
+        "film": "The Fighter",
+        "winner": false
+    },
+    {
+        "year_film": 2010,
+        "year_ceremony": 2011,
+        "ceremony": 83,
+        "category": "DIRECTING",
+        "name": "Tom Hooper",
+        "film": "The King's Speech",
+        "winner": true
+    },
+    {
+        "year_film": 2010,
+        "year_ceremony": 2011,
+        "ceremony": 83,
+        "category": "DIRECTING",
+        "name": "David Fincher",
+        "film": "The Social Network",
+        "winner": false
+    },
+    {
+        "year_film": 2010,
+        "year_ceremony": 2011,
+        "ceremony": 83,
+        "category": "DIRECTING",
+        "name": "Joel Coen and Ethan Coen",
+        "film": "True Grit",
+        "winner": false
+    },
+    {
+        "year_film": 2011,
+        "year_ceremony": 2012,
+        "ceremony": 84,
+        "category": "DIRECTING",
+        "name": "Michel Hazanavicius",
+        "film": "The Artist",
+        "winner": true
+    },
+    {
+        "year_film": 2011,
+        "year_ceremony": 2012,
+        "ceremony": 84,
+        "category": "DIRECTING",
+        "name": "Alexander Payne",
+        "film": "The Descendants",
+        "winner": false
+    },
+    {
+        "year_film": 2011,
+        "year_ceremony": 2012,
+        "ceremony": 84,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "Hugo",
+        "winner": false
+    },
+    {
+        "year_film": 2011,
+        "year_ceremony": 2012,
+        "ceremony": 84,
+        "category": "DIRECTING",
+        "name": "Woody Allen",
+        "film": "Midnight in Paris",
+        "winner": false
+    },
+    {
+        "year_film": 2011,
+        "year_ceremony": 2012,
+        "ceremony": 84,
+        "category": "DIRECTING",
+        "name": "Terrence Malick",
+        "film": "The Tree of Life",
+        "winner": false
+    },
+    {
+        "year_film": 2012,
+        "year_ceremony": 2013,
+        "ceremony": 85,
+        "category": "DIRECTING",
+        "name": "Michael Haneke",
+        "film": "Amour",
+        "winner": false
+    },
+    {
+        "year_film": 2012,
+        "year_ceremony": 2013,
+        "ceremony": 85,
+        "category": "DIRECTING",
+        "name": "Benh Zeitlin",
+        "film": "Beasts of the Southern Wild",
+        "winner": false
+    },
+    {
+        "year_film": 2012,
+        "year_ceremony": 2013,
+        "ceremony": 85,
+        "category": "DIRECTING",
+        "name": "Ang Lee",
+        "film": "Life of Pi",
+        "winner": true
+    },
+    {
+        "year_film": 2012,
+        "year_ceremony": 2013,
+        "ceremony": 85,
+        "category": "DIRECTING",
+        "name": "Steven Spielberg",
+        "film": "Lincoln",
+        "winner": false
+    },
+    {
+        "year_film": 2012,
+        "year_ceremony": 2013,
+        "ceremony": 85,
+        "category": "DIRECTING",
+        "name": "David O. Russell",
+        "film": "Silver Linings Playbook",
+        "winner": false
+    },
+    {
+        "year_film": 2013,
+        "year_ceremony": 2014,
+        "ceremony": 86,
+        "category": "DIRECTING",
+        "name": "David O. Russell",
+        "film": "American Hustle",
+        "winner": false
+    },
+    {
+        "year_film": 2013,
+        "year_ceremony": 2014,
+        "ceremony": 86,
+        "category": "DIRECTING",
+        "name": "Alfonso Cuar\u00f3n",
+        "film": "Gravity",
+        "winner": true
+    },
+    {
+        "year_film": 2013,
+        "year_ceremony": 2014,
+        "ceremony": 86,
+        "category": "DIRECTING",
+        "name": "Alexander Payne",
+        "film": "Nebraska",
+        "winner": false
+    },
+    {
+        "year_film": 2013,
+        "year_ceremony": 2014,
+        "ceremony": 86,
+        "category": "DIRECTING",
+        "name": "Steve McQueen",
+        "film": "12 Years a Slave",
+        "winner": false
+    },
+    {
+        "year_film": 2013,
+        "year_ceremony": 2014,
+        "ceremony": 86,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "The Wolf of Wall Street",
+        "winner": false
+    },
+    {
+        "year_film": 2014,
+        "year_ceremony": 2015,
+        "ceremony": 87,
+        "category": "DIRECTING",
+        "name": "Alejandro G. I\u00f1\u00e1rritu",
+        "film": "Birdman or (The Unexpected Virtue of Ignorance)",
+        "winner": true
+    },
+    {
+        "year_film": 2014,
+        "year_ceremony": 2015,
+        "ceremony": 87,
+        "category": "DIRECTING",
+        "name": "Richard Linklater",
+        "film": "Boyhood",
+        "winner": false
+    },
+    {
+        "year_film": 2014,
+        "year_ceremony": 2015,
+        "ceremony": 87,
+        "category": "DIRECTING",
+        "name": "Bennett Miller",
+        "film": "Foxcatcher",
+        "winner": false
+    },
+    {
+        "year_film": 2014,
+        "year_ceremony": 2015,
+        "ceremony": 87,
+        "category": "DIRECTING",
+        "name": "Wes Anderson",
+        "film": "The Grand Budapest Hotel",
+        "winner": false
+    },
+    {
+        "year_film": 2014,
+        "year_ceremony": 2015,
+        "ceremony": 87,
+        "category": "DIRECTING",
+        "name": "Morten Tyldum",
+        "film": "The Imitation Game",
+        "winner": false
+    },
+    {
+        "year_film": 2015,
+        "year_ceremony": 2016,
+        "ceremony": 88,
+        "category": "DIRECTING",
+        "name": "Adam McKay",
+        "film": "The Big Short",
+        "winner": false
+    },
+    {
+        "year_film": 2015,
+        "year_ceremony": 2016,
+        "ceremony": 88,
+        "category": "DIRECTING",
+        "name": "George Miller",
+        "film": "Mad Max: Fury Road",
+        "winner": false
+    },
+    {
+        "year_film": 2015,
+        "year_ceremony": 2016,
+        "ceremony": 88,
+        "category": "DIRECTING",
+        "name": "Alejandro G. I\u00f1\u00e1rritu",
+        "film": "The Revenant",
+        "winner": true
+    },
+    {
+        "year_film": 2015,
+        "year_ceremony": 2016,
+        "ceremony": 88,
+        "category": "DIRECTING",
+        "name": "Lenny Abrahamson",
+        "film": "Room",
+        "winner": false
+    },
+    {
+        "year_film": 2015,
+        "year_ceremony": 2016,
+        "ceremony": 88,
+        "category": "DIRECTING",
+        "name": "Tom McCarthy",
+        "film": "Spotlight",
+        "winner": false
+    },
+    {
+        "year_film": 2016,
+        "year_ceremony": 2017,
+        "ceremony": 89,
+        "category": "DIRECTING",
+        "name": "Denis Villeneuve",
+        "film": "Arrival",
+        "winner": false
+    },
+    {
+        "year_film": 2016,
+        "year_ceremony": 2017,
+        "ceremony": 89,
+        "category": "DIRECTING",
+        "name": "Mel Gibson",
+        "film": "Hacksaw Ridge",
+        "winner": false
+    },
+    {
+        "year_film": 2016,
+        "year_ceremony": 2017,
+        "ceremony": 89,
+        "category": "DIRECTING",
+        "name": "Damien Chazelle",
+        "film": "La La Land",
+        "winner": true
+    },
+    {
+        "year_film": 2016,
+        "year_ceremony": 2017,
+        "ceremony": 89,
+        "category": "DIRECTING",
+        "name": "Kenneth Lonergan",
+        "film": "Manchester by the Sea",
+        "winner": false
+    },
+    {
+        "year_film": 2016,
+        "year_ceremony": 2017,
+        "ceremony": 89,
+        "category": "DIRECTING",
+        "name": "Barry Jenkins",
+        "film": "Moonlight",
+        "winner": false
+    },
+    {
+        "year_film": 2017,
+        "year_ceremony": 2018,
+        "ceremony": 90,
+        "category": "DIRECTING",
+        "name": "Christopher Nolan",
+        "film": "Dunkirk",
+        "winner": false
+    },
+    {
+        "year_film": 2017,
+        "year_ceremony": 2018,
+        "ceremony": 90,
+        "category": "DIRECTING",
+        "name": "Jordan Peele",
+        "film": "Get Out",
+        "winner": false
+    },
+    {
+        "year_film": 2017,
+        "year_ceremony": 2018,
+        "ceremony": 90,
+        "category": "DIRECTING",
+        "name": "Greta Gerwig",
+        "film": "Lady Bird",
+        "winner": false
+    },
+    {
+        "year_film": 2017,
+        "year_ceremony": 2018,
+        "ceremony": 90,
+        "category": "DIRECTING",
+        "name": "Paul Thomas Anderson",
+        "film": "Phantom Thread",
+        "winner": false
+    },
+    {
+        "year_film": 2017,
+        "year_ceremony": 2018,
+        "ceremony": 90,
+        "category": "DIRECTING",
+        "name": "Guillermo del Toro",
+        "film": "The Shape of Water",
+        "winner": true
+    },
+    {
+        "year_film": 2018,
+        "year_ceremony": 2019,
+        "ceremony": 91,
+        "category": "DIRECTING",
+        "name": "Spike Lee",
+        "film": "BlacKkKlansman",
+        "winner": false
+    },
+    {
+        "year_film": 2018,
+        "year_ceremony": 2019,
+        "ceremony": 91,
+        "category": "DIRECTING",
+        "name": "Pawel Pawlikowski",
+        "film": "Cold War",
+        "winner": false
+    },
+    {
+        "year_film": 2018,
+        "year_ceremony": 2019,
+        "ceremony": 91,
+        "category": "DIRECTING",
+        "name": "Yorgos Lanthimos",
+        "film": "The Favourite",
+        "winner": false
+    },
+    {
+        "year_film": 2018,
+        "year_ceremony": 2019,
+        "ceremony": 91,
+        "category": "DIRECTING",
+        "name": "Alfonso Cuar\u00f3n",
+        "film": "Roma",
+        "winner": true
+    },
+    {
+        "year_film": 2018,
+        "year_ceremony": 2019,
+        "ceremony": 91,
+        "category": "DIRECTING",
+        "name": "Adam McKay",
+        "film": "Vice",
+        "winner": false
+    },
+    {
+        "year_film": 2019,
+        "year_ceremony": 2020,
+        "ceremony": 92,
+        "category": "DIRECTING",
+        "name": "Martin Scorsese",
+        "film": "The Irishman",
+        "winner": false
+    },
+    {
+        "year_film": 2019,
+        "year_ceremony": 2020,
+        "ceremony": 92,
+        "category": "DIRECTING",
+        "name": "Todd Phillips",
+        "film": "Joker",
+        "winner": false
+    },
+    {
+        "year_film": 2019,
+        "year_ceremony": 2020,
+        "ceremony": 92,
+        "category": "DIRECTING",
+        "name": "Sam Mendes",
+        "film": 1917,
+        "winner": false
+    },
+    {
+        "year_film": 2019,
+        "year_ceremony": 2020,
+        "ceremony": 92,
+        "category": "DIRECTING",
+        "name": "Quentin Tarantino",
+        "film": "Once upon a Time...in Hollywood",
+        "winner": false
+    },
+    {
+        "year_film": 2019,
+        "year_ceremony": 2020,
+        "ceremony": 92,
+        "category": "DIRECTING",
+        "name": "Bong Joon Ho",
+        "film": "Parasite",
+        "winner": true
+    },
+    {
+        "year_film": 2020,
+        "year_ceremony": 2021,
+        "ceremony": 93,
+        "category": "DIRECTING",
+        "name": "Thomas Vinterberg",
+        "film": "Another Round",
+        "winner": false
+    },
+    {
+        "year_film": 2020,
+        "year_ceremony": 2021,
+        "ceremony": 93,
+        "category": "DIRECTING",
+        "name": "David Fincher",
+        "film": "Mank",
+        "winner": false
+    },
+    {
+        "year_film": 2020,
+        "year_ceremony": 2021,
+        "ceremony": 93,
+        "category": "DIRECTING",
+        "name": "Lee Isaac Chung",
+        "film": "Minari",
+        "winner": false
+    },
+    {
+        "year_film": 2020,
+        "year_ceremony": 2021,
+        "ceremony": 93,
+        "category": "DIRECTING",
+        "name": "Emerald Fennell",
+        "film": "Promising Young Woman",
+        "winner": false
+    },
+    {
+        "year_film": 2020,
+        "year_ceremony": 2021,
+        "ceremony": 93,
+        "category": "DIRECTING",
+        "name": "Chloé Zhao",
+        "film": "Nomadland",
+        "winner": true
+    }
+]

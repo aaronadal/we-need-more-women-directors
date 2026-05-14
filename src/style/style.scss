@@ -1,0 +1,117 @@
+$font-family-sans-serif: acumin-pro, sans-serif;
+$font-family-wide: acumin-pro-wide, sans-serif;
+
+$white: #ffffff;
+$yellow: #f9af34;
+$orange: #f4a01d;
+$red: #e52528;
+$blue: #29337e;
+
+$shadow: 0 1vw 2vw rgba(0, 0, 0, .3);
+
+@import "~bootstrap/scss/bootstrap-reboot";
+
+html,
+body {
+    height: 100%;
+    background-color: $orange;
+}
+
+html {
+    font-size: 1.5vw;
+}
+
+body {
+    font-size: 1rem;
+}
+
+p {
+    margin: 0;
+}
+
+b {
+    font-weight: bolder;
+}
+
+section {
+    margin: 8vw 0;
+
+    &:first-of-type {
+        margin-top: 0;
+    }
+}
+
+%font-wide {
+    font-family: $font-family-wide;
+    font-weight: 700;
+}
+
+.wrapper {
+    max-width: 84vw;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.welcome-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 4vw 0;
+}
+
+.title {
+    @extend %font-wide;
+    color: $red;
+    font-size: 5vw;
+    line-height: 1.15;
+    margin-bottom: 4vw;
+}
+
+.introduction {
+    margin-left: 30vw;
+    color: $white;
+
+    p + p {
+        margin-top: 2vw;
+    }
+}
+
+.summary {
+    color: $white;
+    margin: 8vw 0 8vw 50vw;
+
+    p + p {
+        margin-top: 2vw;
+    }
+
+    b {
+        color: $red;
+    }
+}
+
+@import "animations";
+@import "people";
+@import "quote";
+@import "timeline";
+@import "credits";
+
+.sources {
+    margin: 8vw 0 0;
+    padding-bottom: 4vw;
+    text-align: right;
+    color: $white;
+    font-weight: normal;
+    font-size: .75rem;
+
+    a, a:hover, a:focus, a:active {
+        color: inherit;
+    }
+
+    i {
+        display: block;
+        width: 30vw;
+        font-size: .6rem;
+        margin: 2vw 0 0 auto;
+    }
+}

@@ -1,0 +1,180 @@
+.people {
+    font-size: 1rem;
+    min-height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-flow: wrap;
+    align-items: center;
+    //justify-content: flex-end;
+
+    .legend {
+        width: 100%;
+        margin: 4vw 0;
+
+        .legend-title {
+            font-size: 2vw;
+            font-weight: bolder;
+            color: $blue;
+            margin-bottom: 1vw;
+            padding: .4vw;
+            line-height: 1.25;
+        }
+
+        .male,
+        .female {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+
+            .count {
+                margin-left: 1vw;
+                color: $white;
+            }
+        }
+
+        .female {
+            .count {
+                color: $red;
+            }
+        }
+
+        .info {
+            font-style: italic;
+            font-size: 1.25vw;
+            margin: -4vw .4vw 0 66vw;
+            color: white;
+            text-align: right;
+            line-height: 1.25;
+        }
+    }
+
+    .static-nominee,
+    .nominee {
+        height: 4vw;
+        width: 4vw;
+        flex: 0 0 auto;
+        padding: .4vw;
+        position: relative;
+        border-radius: 100%;
+
+        transition: padding .25s ease-out;
+
+        &:not(.static-nominee):hover {
+            padding: 0;
+        }
+
+        > .inner {
+            cursor: default;
+            overflow: hidden;
+            background-color: $yellow;
+            border-radius: 100%;
+            width: 100%;
+            height: 100%;
+            
+            border: solid 2px transparent;
+            transition: border-color .25s ease-out;
+
+            &:not(.static) {
+                cursor: pointer;
+            }
+
+            &:not(.static):hover {
+                border-color: $white;
+                transition: border-color .25s ease-out .25s;
+
+                > .popup {
+                    opacity: 1;
+                    width: 32vw;
+                    border-radius: .6vw;
+                    top: calc(100% + .8vw);
+                    left: -2vw;
+                    right: auto;
+                    bottom: auto;
+                    padding: 2vw;
+                    height: 9rem;
+                    background: $white;
+                    box-shadow: $shadow;
+
+                    transition: all .25s ease-out .25s, opacity .25s ease-out .25s;
+
+                    &.right {
+                        left: auto;
+                        right: -2vw;
+                    }
+        
+                    &.bottom {
+                        top: auto;
+                        bottom: calc(100% + .8vw);
+                    }
+
+                    > .inner {
+                        opacity: 1;
+                        transition: opacity .25s ease-out .5s;
+                    }
+                }
+            }
+        }
+
+        .popup {
+            position: absolute;
+            background: inherit;
+            width: 4vw;
+            height: 4vw;
+            border-radius: 100%;
+            box-shadow: none;
+            bottom: 0;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 0;
+            z-index: 10;
+            color: $blue;
+            text-align: center;
+            font-size: 1.5vw;
+            opacity: 0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            transition: none;
+
+            > .inner {
+                opacity: 0;
+                transition: none;
+                width: 100%;
+            }
+
+            .name {
+                @extend %font-wide;
+                font-size: 2vw;
+                text-transform: uppercase;
+            }
+
+            img {
+                width: 60%;
+                margin-bottom: 2vw;
+            }
+        }
+
+        &.woman {
+            > .inner {
+                background-color: $red;
+
+                &:not(.static):hover {
+                    > .popup {
+                        height: 22rem;
+                    }
+                }
+            }
+
+            .popup {
+                color: $red;
+            }
+        }
+
+        &.empty {
+            visibility: hidden;
+        }
+    }
+}

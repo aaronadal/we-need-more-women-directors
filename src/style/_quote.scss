@@ -1,0 +1,29 @@
+.quote {
+    margin: 0 auto ;
+    color: $blue;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+
+    picture {
+        flex: 0 0 20vw;
+        width: 20vw;
+
+        img {
+            width: 100%;
+            border: solid 2px white;
+            border-radius: 100%;
+        }
+    }
+
+    .block-quote {
+        margin-left: 4vw;
+    
+        blockquote {
+            @extend %font-wide;
+            font-size: 1.25em;
+            font-style: italic;
+        }
+    }
+}

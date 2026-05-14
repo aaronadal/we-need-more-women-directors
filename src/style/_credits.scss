@@ -1,0 +1,67 @@
+.credits-placeholder {
+    height: 100vh;
+}
+
+.credits-wrapper {
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    overflow: hidden;
+
+    > .credits {
+        display: block;
+        height: 100%;
+        white-space: nowrap;
+        position: relative;
+
+        .credit {
+            display: inline-block;
+            width: 33.333vw;
+            height: 100%;
+
+            > .inner {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                text-align: center;
+            }
+
+            img {
+                border-radius: 100%;
+                width: 60%;
+                border: 2px solid $white;
+            }
+
+            .name {
+                font-size: 2vw;
+                color: $white;
+                text-transform: uppercase;
+                margin-top: 2vw;
+                font-weight: bolder;
+            }
+
+            .nominee {
+                color: $blue;
+                margin-top: 2vw;
+            }
+
+            .winner {
+                color: $red;
+                text-transform: uppercase;
+                font-weight: bolder;
+                line-height: 1;
+                margin-top: 2vw;
+            }
+            
+            .winner,
+            .space {
+                height: 4vw;
+                display: block;
+            }
+        }
+    }
+}
